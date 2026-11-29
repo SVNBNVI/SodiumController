@@ -1,28 +1,74 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "hall": "East Quad Dining Hall",
   "hallSlug": "east-quad",
-  "isFallback": true,
-  "itemCount": 6,
+  "isFallback": false,
+  "itemCount": 16,
   "items": [
     {
       "allergens": [
+        "Milk",
         "Soy"
       ],
-      "calories": 240.0,
-      "carbs_g": 38.0,
+      "calories": 131.0,
+      "carbs_g": 19.0,
+      "cholesterol_mg": 10.0,
+      "fat_g": 4.0,
+      "fiber_g": 1.0,
+      "id": "sc-east-quad-dinner-1",
+      "mealPeriod": "dinner",
+      "name": "Chicken & Wild Rice Soup",
+      "protein_g": 5.0,
+      "satFat_g": 1.0,
+      "servingSize": "Cup (227g)",
+      "sodium_mg": 1300.0,
+      "station": "Soup",
+      "sugar_g": 4.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 242.0,
+      "carbs_g": 22.0,
+      "cholesterol_mg": 25.0,
+      "fat_g": 10.0,
+      "fiber_g": 1.0,
+      "id": "sc-east-quad-dinner-2",
+      "mealPeriod": "dinner",
+      "name": "Stromboli with Spinach & Peppers",
+      "protein_g": 11.0,
+      "satFat_g": 4.0,
+      "servingSize": "Slice (90g)",
+      "sodium_mg": 444.0,
+      "station": "24 Carrots",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 98.0,
+      "carbs_g": 6.0,
       "cholesterol_mg": 0.0,
       "fat_g": 7.0,
-      "fiber_g": 8.0,
-      "id": "eq-b-1",
-      "mealPeriod": "breakfast",
-      "name": "Overnight Chia Berry Oats",
-      "protein_g": 7.0,
+      "fiber_g": 0.0,
+      "id": "sc-east-quad-dinner-3",
+      "mealPeriod": "dinner",
+      "name": "Arugula Salad",
+      "protein_g": 0.0,
       "satFat_g": 1.0,
-      "servingSize": "1 Cup (210g)",
-      "sodium_mg": 45.0,
-      "station": "Plant-Based",
-      "sugar_g": 11.0,
+      "servingSize": "4 oz. (113g)",
+      "sodium_mg": 66.0,
+      "station": "24 Carrots",
+      "sugar_g": 5.0,
       "tags": [
         "Vegan",
         "Gluten-Free"
@@ -31,93 +77,287 @@
     },
     {
       "allergens": [
-        "Eggs",
-        "Milk"
-      ],
-      "calories": 210.0,
-      "carbs_g": 4.0,
-      "cholesterol_mg": 265.0,
-      "fat_g": 15.0,
-      "fiber_g": 1.0,
-      "id": "eq-b-2",
-      "mealPeriod": "breakfast",
-      "name": "Spinach & Feta Frittata",
-      "protein_g": 14.0,
-      "satFat_g": 6.0,
-      "servingSize": "1 Wedge (130g)",
-      "sodium_mg": 430.0,
-      "station": "Homestyle",
-      "sugar_g": 2.0,
-      "tags": [
-        "Vegetarian",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 290.0,
-      "carbs_g": 42.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 8.0,
-      "fiber_g": 10.0,
-      "id": "eq-l-1",
-      "mealPeriod": "lunch",
-      "name": "Chana Masala Chickpea Curry",
-      "protein_g": 12.0,
-      "satFat_g": 1.0,
-      "servingSize": "1 Cup (220g)",
-      "sodium_mg": 640.0,
-      "station": "Curry Up",
-      "sugar_g": 6.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 180.0,
-      "carbs_g": 39.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.5,
-      "fiber_g": 1.0,
-      "id": "eq-l-2",
-      "mealPeriod": "lunch",
-      "name": "Steamed Basmati Rice",
-      "protein_g": 4.0,
-      "satFat_g": 0.0,
-      "servingSize": "3/4 Cup (140g)",
-      "sodium_mg": 15.0,
-      "station": "Curry Up",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Soy",
         "Wheat",
+        "Soy",
         "Sesame"
       ],
-      "calories": 320.0,
-      "carbs_g": 28.0,
+      "calories": 157.0,
+      "carbs_g": 32.0,
       "cholesterol_mg": 0.0,
-      "fat_g": 15.0,
+      "fat_g": 3.0,
       "fiber_g": 4.0,
-      "id": "eq-d-1",
+      "id": "sc-east-quad-dinner-4",
       "mealPeriod": "dinner",
-      "name": "Crispy Sesame Tofu Stir-Fry",
-      "protein_g": 18.0,
-      "satFat_g": 2.5,
-      "servingSize": "1 Cup (200g)",
-      "sodium_mg": 820.0,
-      "station": "Plant-Based",
-      "sugar_g": 9.0,
+      "name": "Vegan Sloppy Joe",
+      "protein_g": 4.0,
+      "satFat_g": 1.0,
+      "servingSize": "Sandwich (77g)",
+      "sodium_mg": 423.0,
+      "station": "24 Carrots",
+      "sugar_g": 6.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 162.0,
+      "carbs_g": 13.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 11.0,
+      "fiber_g": 1.0,
+      "id": "sc-east-quad-dinner-5",
+      "mealPeriod": "dinner",
+      "name": "Kettle Potato Chips",
+      "protein_g": 2.0,
+      "satFat_g": 1.0,
+      "servingSize": "1 oz Serving (28g)",
+      "sodium_mg": 116.0,
+      "station": "24 Carrots",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 117.0,
+      "carbs_g": 9.0,
+      "cholesterol_mg": 15.0,
+      "fat_g": 7.0,
+      "fiber_g": 1.0,
+      "id": "sc-east-quad-dinner-6",
+      "mealPeriod": "dinner",
+      "name": "Blanco Flatbread Pizza",
+      "protein_g": 5.0,
+      "satFat_g": 2.0,
+      "servingSize": "Slice (44g)",
+      "sodium_mg": 166.0,
+      "station": "24 Carrots",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 141.0,
+      "carbs_g": 1.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 9.0,
+      "fiber_g": 0.0,
+      "id": "sc-east-quad-dinner-7",
+      "mealPeriod": "dinner",
+      "name": "Blackened Chicken Thigh",
+      "protein_g": 16.0,
+      "satFat_g": 3.0,
+      "servingSize": "3 oz Piece (85g)",
+      "sodium_mg": 511.0,
+      "station": "Halal",
+      "sugar_g": 0.0,
+      "tags": [
+        "Halal",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 96.0,
+      "carbs_g": 20.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 4.0,
+      "id": "sc-east-quad-dinner-8",
+      "mealPeriod": "dinner",
+      "name": "Vegan Baked Beans",
+      "protein_g": 4.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 253.0,
+      "station": "Halal",
+      "sugar_g": 8.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 42.0,
+      "carbs_g": 6.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 2.0,
+      "fiber_g": 2.0,
+      "id": "sc-east-quad-dinner-9",
+      "mealPeriod": "dinner",
+      "name": "Roasted Broccoli",
+      "protein_g": 2.0,
+      "satFat_g": 0.0,
+      "servingSize": "3 oz Serving (85g)",
+      "sodium_mg": 64.0,
+      "station": "Halal",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 123.0,
+      "carbs_g": 10.0,
+      "cholesterol_mg": 18.0,
+      "fat_g": 6.0,
+      "fiber_g": 1.0,
+      "id": "sc-east-quad-dinner-10",
+      "mealPeriod": "dinner",
+      "name": "Vegetable Flatbread Pizza",
+      "protein_g": 7.0,
+      "satFat_g": 3.0,
+      "servingSize": "Slice (78g)",
+      "sodium_mg": 265.0,
+      "station": "Pizziti",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 113.0,
+      "carbs_g": 10.0,
+      "cholesterol_mg": 15.0,
+      "fat_g": 5.0,
+      "fiber_g": 1.0,
+      "id": "sc-east-quad-dinner-11",
+      "mealPeriod": "dinner",
+      "name": "Cheese Flatbread Pizza",
+      "protein_g": 6.0,
+      "satFat_g": 3.0,
+      "servingSize": "Slice (47g)",
+      "sodium_mg": 253.0,
+      "station": "Pizziti",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 112.0,
+      "carbs_g": 8.0,
+      "cholesterol_mg": 17.0,
+      "fat_g": 6.0,
+      "fiber_g": 1.0,
+      "id": "sc-east-quad-dinner-12",
+      "mealPeriod": "dinner",
+      "name": "Pepperoni Flatbread Pizza",
+      "protein_g": 6.0,
+      "satFat_g": 3.0,
+      "servingSize": "Slice (53g)",
+      "sodium_mg": 275.0,
+      "station": "Pizziti",
+      "sugar_g": 1.0,
+      "tags": [
+        "Halal"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 172.0,
+      "carbs_g": 9.0,
+      "cholesterol_mg": 30.0,
+      "fat_g": 10.0,
+      "fiber_g": 1.0,
+      "id": "sc-east-quad-dinner-13",
+      "mealPeriod": "dinner",
+      "name": "Cheese Flatbread",
+      "protein_g": 10.0,
+      "satFat_g": 5.0,
+      "servingSize": "Piece (51g)",
+      "sodium_mg": 336.0,
+      "station": "Pizziti",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 152.0,
+      "carbs_g": 21.0,
+      "cholesterol_mg": 5.0,
+      "fat_g": 7.0,
+      "fiber_g": 1.0,
+      "id": "sc-east-quad-dinner-14",
+      "mealPeriod": "dinner",
+      "name": "Chocolate Chunk Cookies",
+      "protein_g": 2.0,
+      "satFat_g": 3.0,
+      "servingSize": "Cookie (35g)",
+      "sodium_mg": 117.0,
+      "station": "MBakery",
+      "sugar_g": 13.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 244.0,
+      "carbs_g": 33.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 14.0,
+      "fiber_g": 2.0,
+      "id": "sc-east-quad-dinner-15",
+      "mealPeriod": "dinner",
+      "name": "Dutch Apple Pie",
+      "protein_g": 3.0,
+      "satFat_g": 6.0,
+      "servingSize": "Slice (85g)",
+      "sodium_mg": 231.0,
+      "station": "MBakery",
+      "sugar_g": 16.0,
       "tags": [
         "Vegan"
       ],
@@ -125,29 +365,35 @@
     },
     {
       "allergens": [
-        "Fish"
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
       ],
-      "calories": 260.0,
-      "carbs_g": 1.0,
-      "cholesterol_mg": 75.0,
-      "fat_g": 15.0,
+      "calories": 167.0,
+      "carbs_g": 30.0,
+      "cholesterol_mg": 8.0,
+      "fat_g": 5.0,
       "fiber_g": 0.0,
-      "id": "eq-d-2",
+      "id": "sc-east-quad-dinner-16",
       "mealPeriod": "dinner",
-      "name": "Herb-Baked Atlantic Salmon",
-      "protein_g": 28.0,
-      "satFat_g": 3.0,
-      "servingSize": "1 Fillet (125g)",
-      "sodium_mg": 290.0,
-      "station": "Signature",
-      "sugar_g": 0.0,
+      "name": "Churros",
+      "protein_g": 1.0,
+      "satFat_g": 2.0,
+      "servingSize": "Churro (47g)",
+      "sodium_mg": 93.0,
+      "station": "MBakery",
+      "sugar_g": 18.0,
       "tags": [
+        "Vegan",
+        "Vegetarian",
+        "Halal",
         "Gluten-Free"
       ],
       "transFat_g": 0.0
     }
   ],
-  "lastUpdated": "2026-11-28T16:40:09Z",
+  "lastUpdated": "2026-11-29T16:45:50Z",
   "project": "SodiumController",
-  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/east-quad/?menuDate=2026-11-28"
+  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/east-quad/?menuDate=2026-11-29"
 }
