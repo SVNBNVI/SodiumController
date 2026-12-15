@@ -1,9 +1,9 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "hall": "Markley Dining Hall",
   "hallSlug": "markley",
   "isFallback": false,
-  "itemCount": 12,
+  "itemCount": 44,
   "items": [
     {
       "allergens": [],
@@ -12,8 +12,8 @@
       "cholesterol_mg": 0.0,
       "fat_g": 3.0,
       "fiber_g": 5.0,
-      "id": "sc-markley-lunch-1",
-      "mealPeriod": "lunch",
+      "id": "sc-markley-breakfast-1",
+      "mealPeriod": "breakfast",
       "name": "Oatmeal",
       "protein_g": 6.0,
       "satFat_g": 1.0,
@@ -27,25 +27,91 @@
       "transFat_g": 0.0
     },
     {
-      "allergens": [
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 370.0,
-      "carbs_g": 17.0,
-      "cholesterol_mg": 51.0,
-      "fat_g": 24.0,
-      "fiber_g": 1.0,
-      "id": "sc-markley-lunch-2",
-      "mealPeriod": "lunch",
-      "name": "Chicken Patty",
-      "protein_g": 21.0,
-      "satFat_g": 3.0,
-      "servingSize": "Patty (100g)",
-      "sodium_mg": 709.0,
+      "allergens": [],
+      "calories": 42.0,
+      "carbs_g": 6.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 2.0,
+      "fiber_g": 2.0,
+      "id": "sc-markley-breakfast-2",
+      "mealPeriod": "breakfast",
+      "name": "Roasted Broccoli",
+      "protein_g": 2.0,
+      "satFat_g": 0.0,
+      "servingSize": "3 oz Serving (85g)",
+      "sodium_mg": 64.0,
       "station": "Toast",
       "sugar_g": 1.0,
-      "tags": [],
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Soy"
+      ],
+      "calories": 197.0,
+      "carbs_g": 14.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 8.0,
+      "fiber_g": 6.0,
+      "id": "sc-markley-breakfast-3",
+      "mealPeriod": "breakfast",
+      "name": "Scrambled Tempeh",
+      "protein_g": 18.0,
+      "satFat_g": 2.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 222.0,
+      "station": "Toast",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 149.0,
+      "carbs_g": 16.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 9.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-breakfast-4",
+      "mealPeriod": "breakfast",
+      "name": "Potato Tots",
+      "protein_g": 1.0,
+      "satFat_g": 1.0,
+      "servingSize": "1/2 Cup (85g)",
+      "sodium_mg": 382.0,
+      "station": "Toast",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 74.0,
+      "carbs_g": 0.0,
+      "cholesterol_mg": 28.0,
+      "fat_g": 5.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-breakfast-5",
+      "mealPeriod": "breakfast",
+      "name": "Turkey Sausage Patty",
+      "protein_g": 7.0,
+      "satFat_g": 1.0,
+      "servingSize": "Patty (45g)",
+      "sodium_mg": 158.0,
+      "station": "Toast",
+      "sugar_g": 0.0,
+      "tags": [
+        "Gluten-Free"
+      ],
       "transFat_g": 0.0
     },
     {
@@ -58,8 +124,8 @@
       "cholesterol_mg": 336.0,
       "fat_g": 12.0,
       "fiber_g": 0.0,
-      "id": "sc-markley-lunch-3",
-      "mealPeriod": "lunch",
+      "id": "sc-markley-breakfast-6",
+      "mealPeriod": "breakfast",
       "name": "Scrambled Eggs",
       "protein_g": 11.0,
       "satFat_g": 4.0,
@@ -76,23 +142,24 @@
     {
       "allergens": [
         "Milk",
+        "Eggs",
         "Wheat",
         "Soy"
       ],
-      "calories": 85.0,
-      "carbs_g": 16.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 1.0,
-      "fiber_g": 0.0,
-      "id": "sc-markley-lunch-4",
-      "mealPeriod": "lunch",
-      "name": "Butterscotch Chip Pancakes",
-      "protein_g": 2.0,
-      "satFat_g": 1.0,
-      "servingSize": "Pancake (45g)",
-      "sodium_mg": 283.0,
+      "calories": 284.0,
+      "carbs_g": 35.0,
+      "cholesterol_mg": 103.0,
+      "fat_g": 12.0,
+      "fiber_g": 2.0,
+      "id": "sc-markley-breakfast-7",
+      "mealPeriod": "breakfast",
+      "name": "Cinnamon Swirl French Toast",
+      "protein_g": 9.0,
+      "satFat_g": 2.0,
+      "servingSize": "2 Slices (100g)",
+      "sodium_mg": 262.0,
       "station": "Toast",
-      "sugar_g": 5.0,
+      "sugar_g": 9.0,
       "tags": [
         "Vegetarian"
       ],
@@ -100,22 +167,271 @@
     },
     {
       "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
         "Soy"
       ],
-      "calories": 74.0,
-      "carbs_g": 6.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 3.0,
-      "fiber_g": 2.0,
-      "id": "sc-markley-lunch-5",
-      "mealPeriod": "lunch",
-      "name": "Garden Scrambled Tofu",
-      "protein_g": 7.0,
+      "calories": 176.0,
+      "carbs_g": 24.0,
+      "cholesterol_mg": 17.0,
+      "fat_g": 8.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-breakfast-8",
+      "mealPeriod": "breakfast",
+      "name": "Chocolate Chocolate Chip Muffins",
+      "protein_g": 2.0,
+      "satFat_g": 2.0,
+      "servingSize": "Muffin (54g)",
+      "sodium_mg": 172.0,
+      "station": "MBakery",
+      "sugar_g": 15.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 112.0,
+      "carbs_g": 22.0,
+      "cholesterol_mg": 3.0,
+      "fat_g": 2.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-breakfast-9",
+      "mealPeriod": "breakfast",
+      "name": "Cinnamon Rolls",
+      "protein_g": 3.0,
       "satFat_g": 1.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 470.0,
-      "station": "24 Carrots",
+      "servingSize": "Roll (38g)",
+      "sodium_mg": 109.0,
+      "station": "MBakery",
+      "sugar_g": 6.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 255.0,
+      "carbs_g": 35.0,
+      "cholesterol_mg": 6.0,
+      "fat_g": 7.0,
+      "fiber_g": 7.0,
+      "id": "sc-markley-lunch-10",
+      "mealPeriod": "lunch",
+      "name": "Black Bean Burger w/ White Bun",
+      "protein_g": 16.0,
+      "satFat_g": 2.0,
+      "servingSize": "Sandwich (145g)",
+      "sodium_mg": 540.0,
+      "station": "Grill",
+      "sugar_g": 4.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 355.0,
+      "carbs_g": 26.0,
+      "cholesterol_mg": 26.0,
+      "fat_g": 23.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-lunch-11",
+      "mealPeriod": "lunch",
+      "name": "Grilled Cheese",
+      "protein_g": 9.0,
+      "satFat_g": 7.0,
+      "servingSize": "Each (98g)",
+      "sodium_mg": 782.0,
+      "station": "Grill",
       "sugar_g": 3.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 264.0,
+      "carbs_g": 17.0,
+      "cholesterol_mg": 100.0,
+      "fat_g": 11.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-lunch-12",
+      "mealPeriod": "lunch",
+      "name": "Turkey Burger on White Bun",
+      "protein_g": 23.0,
+      "satFat_g": 4.0,
+      "servingSize": "Burger (165g)",
+      "sodium_mg": 717.0,
+      "station": "Grill",
+      "sugar_g": 2.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 224.0,
+      "carbs_g": 41.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 4.0,
+      "fiber_g": 6.0,
+      "id": "sc-markley-lunch-13",
+      "mealPeriod": "lunch",
+      "name": "Sweet Potato Quinoa Burger on White Bun",
+      "protein_g": 7.0,
+      "satFat_g": 0.0,
+      "servingSize": "Burger (148g)",
+      "sodium_mg": 506.0,
+      "station": "Grill",
+      "sugar_g": 5.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 186.0,
+      "carbs_g": 15.0,
+      "cholesterol_mg": 23.0,
+      "fat_g": 10.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-lunch-14",
+      "mealPeriod": "lunch",
+      "name": "Markley 7\" Individual Pizza",
+      "protein_g": 9.0,
+      "satFat_g": 4.0,
+      "servingSize": "1 CUSTOMER (75g)",
+      "sodium_mg": 448.0,
+      "station": "Pizza",
+      "sugar_g": 2.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 83.0,
+      "carbs_g": 11.0,
+      "cholesterol_mg": 21.0,
+      "fat_g": 2.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-lunch-15",
+      "mealPeriod": "lunch",
+      "name": "Pennsylvania Dutch Chicken Soup",
+      "protein_g": 4.0,
+      "satFat_g": 1.0,
+      "servingSize": "8 oz Cup (227g)",
+      "sodium_mg": 360.0,
+      "station": "Soup",
+      "sugar_g": 2.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 162.0,
+      "carbs_g": 13.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 11.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-lunch-16",
+      "mealPeriod": "lunch",
+      "name": "Kettle Potato Chips",
+      "protein_g": 2.0,
+      "satFat_g": 1.0,
+      "servingSize": "1 oz Serving (28g)",
+      "sodium_mg": 116.0,
+      "station": "Signature Maize",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 380.0,
+      "carbs_g": 29.0,
+      "cholesterol_mg": 42.0,
+      "fat_g": 20.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-lunch-17",
+      "mealPeriod": "lunch",
+      "name": "Chicken Bulgogi Hoagie",
+      "protein_g": 20.0,
+      "satFat_g": 6.0,
+      "servingSize": "1/2 Sandwich (198g)",
+      "sodium_mg": 1035.0,
+      "station": "Signature Maize",
+      "sugar_g": 7.0,
+      "tags": [
+        "Halal"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Soy"
+      ],
+      "calories": 112.0,
+      "carbs_g": 2.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 6.0,
+      "fiber_g": 2.0,
+      "id": "sc-markley-lunch-18",
+      "mealPeriod": "lunch",
+      "name": "Mojito Tofu",
+      "protein_g": 12.0,
+      "satFat_g": 1.0,
+      "servingSize": "3 oz Serving (85g)",
+      "sodium_mg": 25.0,
+      "station": "24 Carrots",
+      "sugar_g": 0.0,
       "tags": [
         "Vegan",
         "Gluten-Free"
@@ -124,18 +440,40 @@
     },
     {
       "allergens": [],
-      "calories": 270.0,
-      "carbs_g": 2.0,
-      "cholesterol_mg": 90.0,
-      "fat_g": 19.0,
+      "calories": 117.0,
+      "carbs_g": 25.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 1.0,
       "fiber_g": 1.0,
-      "id": "sc-markley-lunch-6",
+      "id": "sc-markley-lunch-19",
       "mealPeriod": "lunch",
-      "name": "Halal Ancho Chicken",
-      "protein_g": 23.0,
-      "satFat_g": 5.0,
-      "servingSize": "4 Oz Serving (113g)",
-      "sodium_mg": 275.0,
+      "name": "Cilantro Lime Brown Rice",
+      "protein_g": 3.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (85g)",
+      "sodium_mg": 243.0,
+      "station": "24 Carrots",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 148.0,
+      "carbs_g": 0.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 10.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-lunch-20",
+      "mealPeriod": "lunch",
+      "name": "Halal Margarita Chicken Thighs",
+      "protein_g": 15.0,
+      "satFat_g": 3.0,
+      "servingSize": "3 oz Serving (89g)",
+      "sodium_mg": 368.0,
       "station": "Halal",
       "sugar_g": 0.0,
       "tags": [
@@ -146,20 +484,20 @@
     },
     {
       "allergens": [],
-      "calories": 150.0,
+      "calories": 117.0,
       "carbs_g": 25.0,
       "cholesterol_mg": 0.0,
-      "fat_g": 4.0,
-      "fiber_g": 2.0,
-      "id": "sc-markley-lunch-7",
+      "fat_g": 1.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-lunch-21",
       "mealPeriod": "lunch",
-      "name": "Roasted Red Potatoes",
+      "name": "Cilantro Lime Brown Rice",
       "protein_g": 3.0,
       "satFat_g": 0.0,
-      "servingSize": "5 oz Portion (142g)",
-      "sodium_mg": 169.0,
+      "servingSize": "1/2 Cup (85g)",
+      "sodium_mg": 243.0,
       "station": "Halal",
-      "sugar_g": 2.0,
+      "sugar_g": 1.0,
       "tags": [
         "Vegan",
         "Gluten-Free"
@@ -168,20 +506,474 @@
     },
     {
       "allergens": [],
-      "calories": 16.0,
-      "carbs_g": 3.0,
+      "calories": 79.0,
+      "carbs_g": 5.0,
       "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
+      "fat_g": 7.0,
       "fiber_g": 1.0,
-      "id": "sc-markley-lunch-8",
+      "id": "sc-markley-lunch-22",
       "mealPeriod": "lunch",
-      "name": "Roasted Cauliflower",
+      "name": "Herbed Grilled Zucchini",
+      "protein_g": 1.0,
+      "satFat_g": 1.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 20.0,
+      "station": "Halal",
+      "sugar_g": 3.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Eggs"
+      ],
+      "calories": 198.0,
+      "carbs_g": 1.0,
+      "cholesterol_mg": 50.0,
+      "fat_g": 14.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-lunch-23",
+      "mealPeriod": "lunch",
+      "name": "Chicken Salad",
+      "protein_g": 16.0,
+      "satFat_g": 2.0,
+      "servingSize": "3 oz Serving (85g)",
+      "sodium_mg": 517.0,
+      "station": "Deli",
+      "sugar_g": 0.0,
+      "tags": [
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 317.0,
+      "carbs_g": 42.0,
+      "cholesterol_mg": 162.0,
+      "fat_g": 13.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-lunch-24",
+      "mealPeriod": "lunch",
+      "name": "Key Lime Squares",
+      "protein_g": 7.0,
+      "satFat_g": 7.0,
+      "servingSize": "Pieces (105g)",
+      "sodium_mg": 106.0,
+      "station": "MBakery",
+      "sugar_g": 38.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 297.0,
+      "carbs_g": 38.0,
+      "cholesterol_mg": 24.0,
+      "fat_g": 15.0,
+      "fiber_g": 2.0,
+      "id": "sc-markley-lunch-25",
+      "mealPeriod": "lunch",
+      "name": "Chocolate Chip Brookie Bars",
+      "protein_g": 4.0,
+      "satFat_g": 8.0,
+      "servingSize": "Bars (74g)",
+      "sodium_mg": 309.0,
+      "station": "MBakery",
+      "sugar_g": 24.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 439.0,
+      "carbs_g": 63.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 20.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-lunch-26",
+      "mealPeriod": "lunch",
+      "name": "Double Vanilla Cake",
+      "protein_g": 4.0,
+      "satFat_g": 9.0,
+      "servingSize": "Slice (125g)",
+      "sodium_mg": 505.0,
+      "station": "MBakery",
+      "sugar_g": 39.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 152.0,
+      "carbs_g": 21.0,
+      "cholesterol_mg": 5.0,
+      "fat_g": 7.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-lunch-27",
+      "mealPeriod": "lunch",
+      "name": "Chocolate Chunk Cookies",
+      "protein_g": 2.0,
+      "satFat_g": 3.0,
+      "servingSize": "Cookie (35g)",
+      "sodium_mg": 117.0,
+      "station": "MBakery",
+      "sugar_g": 13.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 255.0,
+      "carbs_g": 35.0,
+      "cholesterol_mg": 6.0,
+      "fat_g": 7.0,
+      "fiber_g": 7.0,
+      "id": "sc-markley-dinner-28",
+      "mealPeriod": "dinner",
+      "name": "Black Bean Burger w/ White Bun",
+      "protein_g": 16.0,
+      "satFat_g": 2.0,
+      "servingSize": "Sandwich (145g)",
+      "sodium_mg": 540.0,
+      "station": "Grill",
+      "sugar_g": 4.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 355.0,
+      "carbs_g": 26.0,
+      "cholesterol_mg": 26.0,
+      "fat_g": 23.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-dinner-29",
+      "mealPeriod": "dinner",
+      "name": "Grilled Cheese",
+      "protein_g": 9.0,
+      "satFat_g": 7.0,
+      "servingSize": "Each (98g)",
+      "sodium_mg": 782.0,
+      "station": "Grill",
+      "sugar_g": 3.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 264.0,
+      "carbs_g": 17.0,
+      "cholesterol_mg": 100.0,
+      "fat_g": 11.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-dinner-30",
+      "mealPeriod": "dinner",
+      "name": "Turkey Burger on White Bun",
+      "protein_g": 23.0,
+      "satFat_g": 4.0,
+      "servingSize": "Burger (165g)",
+      "sodium_mg": 717.0,
+      "station": "Grill",
+      "sugar_g": 2.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 224.0,
+      "carbs_g": 41.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 4.0,
+      "fiber_g": 6.0,
+      "id": "sc-markley-dinner-31",
+      "mealPeriod": "dinner",
+      "name": "Sweet Potato Quinoa Burger on White Bun",
+      "protein_g": 7.0,
+      "satFat_g": 0.0,
+      "servingSize": "Burger (148g)",
+      "sodium_mg": 506.0,
+      "station": "Grill",
+      "sugar_g": 5.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 186.0,
+      "carbs_g": 15.0,
+      "cholesterol_mg": 23.0,
+      "fat_g": 10.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-dinner-32",
+      "mealPeriod": "dinner",
+      "name": "Markley 7\" Individual Pizza",
+      "protein_g": 9.0,
+      "satFat_g": 4.0,
+      "servingSize": "1 CUSTOMER (75g)",
+      "sodium_mg": 448.0,
+      "station": "Pizza",
+      "sugar_g": 2.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 83.0,
+      "carbs_g": 11.0,
+      "cholesterol_mg": 21.0,
+      "fat_g": 2.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-dinner-33",
+      "mealPeriod": "dinner",
+      "name": "Pennsylvania Dutch Chicken Soup",
+      "protein_g": 4.0,
+      "satFat_g": 1.0,
+      "servingSize": "8 oz Cup (227g)",
+      "sodium_mg": 360.0,
+      "station": "Soup",
+      "sugar_g": 2.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat"
+      ],
+      "calories": 63.0,
+      "carbs_g": 7.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-dinner-34",
+      "mealPeriod": "dinner",
+      "name": "Samosas",
       "protein_g": 1.0,
       "satFat_g": 0.0,
-      "servingSize": "2 oz (57g)",
-      "sodium_mg": 19.0,
-      "station": "Halal",
+      "servingSize": "Each (20g)",
+      "sodium_mg": 104.0,
+      "station": "Signature Maize",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Fish"
+      ],
+      "calories": 177.0,
+      "carbs_g": 3.0,
+      "cholesterol_mg": 49.0,
+      "fat_g": 7.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-dinner-35",
+      "mealPeriod": "dinner",
+      "name": "Tandoori Salmon",
+      "protein_g": 23.0,
+      "satFat_g": 1.0,
+      "servingSize": "4 oz Serving (134g)",
+      "sodium_mg": 326.0,
+      "station": "Signature Maize",
       "sugar_g": 1.0,
+      "tags": [
+        "Halal",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 184.0,
+      "carbs_g": 14.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 15.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-dinner-36",
+      "mealPeriod": "dinner",
+      "name": "Roasted Baby Carrots",
+      "protein_g": 0.0,
+      "satFat_g": 1.0,
+      "servingSize": "6 oz serving (170g)",
+      "sodium_mg": 181.0,
+      "station": "Signature Maize",
+      "sugar_g": 7.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 193.0,
+      "carbs_g": 43.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 2.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-dinner-37",
+      "mealPeriod": "dinner",
+      "name": "Basmati Rice",
+      "protein_g": 4.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 356.0,
+      "station": "Signature Maize",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 184.0,
+      "carbs_g": 14.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 15.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-dinner-38",
+      "mealPeriod": "dinner",
+      "name": "Roasted Baby Carrots",
+      "protein_g": 0.0,
+      "satFat_g": 1.0,
+      "servingSize": "6 oz serving (170g)",
+      "sodium_mg": 181.0,
+      "station": "24 Carrots",
+      "sugar_g": 7.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 193.0,
+      "carbs_g": 43.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 2.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-dinner-39",
+      "mealPeriod": "dinner",
+      "name": "Basmati Rice",
+      "protein_g": 4.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 356.0,
+      "station": "24 Carrots",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 132.0,
+      "carbs_g": 0.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 8.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-dinner-40",
+      "mealPeriod": "dinner",
+      "name": "Grilled Chicken Thigh",
+      "protein_g": 15.0,
+      "satFat_g": 3.0,
+      "servingSize": "3 oz (85g)",
+      "sodium_mg": 65.0,
+      "station": "Halal",
+      "sugar_g": 0.0,
+      "tags": [
+        "Halal",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 80.0,
+      "carbs_g": 12.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
+      "fiber_g": 5.0,
+      "id": "sc-markley-dinner-41",
+      "mealPeriod": "dinner",
+      "name": "Sauteed Green Beans",
+      "protein_g": 3.0,
+      "satFat_g": 0.0,
+      "servingSize": "6 oz Serving (170g)",
+      "sodium_mg": 84.0,
+      "station": "Halal",
+      "sugar_g": 5.0,
       "tags": [
         "Vegan",
         "Gluten-Free"
@@ -200,8 +992,8 @@
       "cholesterol_mg": 5.0,
       "fat_g": 7.0,
       "fiber_g": 1.0,
-      "id": "sc-markley-lunch-9",
-      "mealPeriod": "lunch",
+      "id": "sc-markley-dinner-42",
+      "mealPeriod": "dinner",
       "name": "Chocolate Chunk Cookies",
       "protein_g": 2.0,
       "satFat_g": 3.0,
@@ -216,75 +1008,49 @@
     },
     {
       "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat"
-      ],
-      "calories": 181.0,
-      "carbs_g": 23.0,
-      "cholesterol_mg": 22.0,
-      "fat_g": 9.0,
-      "fiber_g": 1.0,
-      "id": "sc-markley-lunch-10",
-      "mealPeriod": "lunch",
-      "name": "Apple Cinnamon Muffins",
-      "protein_g": 2.0,
-      "satFat_g": 2.0,
-      "servingSize": "Muffin (54g)",
-      "sodium_mg": 172.0,
-      "station": "MBakery",
-      "sugar_g": 12.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Peanuts",
         "Wheat",
         "Soy"
       ],
-      "calories": 118.0,
-      "carbs_g": 15.0,
-      "cholesterol_mg": 12.0,
-      "fat_g": 6.0,
-      "fiber_g": 2.0,
-      "id": "sc-markley-lunch-11",
-      "mealPeriod": "lunch",
-      "name": "Breakfast Cookies with Peanuts",
+      "calories": 439.0,
+      "carbs_g": 63.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 20.0,
+      "fiber_g": 1.0,
+      "id": "sc-markley-dinner-43",
+      "mealPeriod": "dinner",
+      "name": "Double Vanilla Cake",
       "protein_g": 4.0,
-      "satFat_g": 1.0,
-      "servingSize": "Cookie (33g)",
-      "sodium_mg": 269.0,
+      "satFat_g": 9.0,
+      "servingSize": "Slice (125g)",
+      "sodium_mg": 505.0,
       "station": "MBakery",
-      "sugar_g": 7.0,
+      "sugar_g": 39.0,
       "tags": [
-        "Vegetarian"
+        "Vegan"
       ],
       "transFat_g": 0.0
     },
     {
       "allergens": [
+        "Milk",
         "Eggs",
-        "Wheat"
+        "Wheat",
+        "Soy"
       ],
-      "calories": 164.0,
-      "carbs_g": 23.0,
-      "cholesterol_mg": 17.0,
-      "fat_g": 7.0,
-      "fiber_g": 1.0,
-      "id": "sc-markley-lunch-12",
-      "mealPeriod": "lunch",
-      "name": "Blueberry Muffins",
-      "protein_g": 2.0,
-      "satFat_g": 1.0,
-      "servingSize": "Muffin (54g)",
-      "sodium_mg": 138.0,
+      "calories": 238.0,
+      "carbs_g": 22.0,
+      "cholesterol_mg": 81.0,
+      "fat_g": 16.0,
+      "fiber_g": 0.0,
+      "id": "sc-markley-dinner-44",
+      "mealPeriod": "dinner",
+      "name": "Cheesecake",
+      "protein_g": 4.0,
+      "satFat_g": 10.0,
+      "servingSize": "Piece (74g)",
+      "sodium_mg": 159.0,
       "station": "MBakery",
-      "sugar_g": 13.0,
+      "sugar_g": 17.0,
       "tags": [
         "Vegan",
         "Vegetarian",
@@ -294,7 +1060,7 @@
       "transFat_g": 0.0
     }
   ],
-  "lastUpdated": "2026-12-13T23:31:12Z",
+  "lastUpdated": "2026-12-15T04:34:08Z",
   "project": "SodiumController",
-  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/markley/?menuDate=2026-12-13"
+  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/markley/?menuDate=2026-12-14"
 }
