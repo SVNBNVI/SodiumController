@@ -1,26 +1,71 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "hall": "Bursley Dining Hall",
   "hallSlug": "bursley",
-  "isFallback": true,
-  "itemCount": 10,
+  "isFallback": false,
+  "itemCount": 56,
   "items": [
     {
       "allergens": [],
-      "calories": 183.0,
-      "carbs_g": 33.0,
+      "calories": 200.0,
+      "carbs_g": 36.0,
       "cholesterol_mg": 0.0,
       "fat_g": 3.0,
       "fiber_g": 5.0,
-      "id": "b-1",
+      "id": "sc-bursley-breakfast-1",
       "mealPeriod": "breakfast",
       "name": "Oatmeal",
-      "protein_g": 6.0,
+      "protein_g": 7.0,
       "satFat_g": 1.0,
       "servingSize": "Cups (253g)",
       "sodium_mg": 3.0,
       "station": "Hot Cereal",
       "sugar_g": 1.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 15.0,
+      "carbs_g": 4.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 0.0,
+      "id": "sc-bursley-breakfast-2",
+      "mealPeriod": "breakfast",
+      "name": "Brown Sugar",
+      "protein_g": 0.0,
+      "satFat_g": 0.0,
+      "servingSize": "Teaspoon (4g)",
+      "sodium_mg": 0.0,
+      "station": "Hot Cereal",
+      "sugar_g": 4.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Soy"
+      ],
+      "calories": 92.0,
+      "carbs_g": 17.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 2.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-breakfast-3",
+      "mealPeriod": "breakfast",
+      "name": "Hash Browns",
+      "protein_g": 1.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (91g)",
+      "sodium_mg": 138.0,
+      "station": "Toast",
+      "sugar_g": 0.0,
       "tags": [
         "Vegan",
         "Gluten-Free"
@@ -29,39 +74,18 @@
     },
     {
       "allergens": [],
-      "calories": 207.0,
-      "carbs_g": 22.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 15.0,
-      "fiber_g": 2.0,
-      "id": "b-2",
-      "mealPeriod": "breakfast",
-      "name": "Deep Fried Hashbrowns",
-      "protein_g": 2.0,
-      "satFat_g": 2.0,
-      "servingSize": "2 Tritaters (113g)",
-      "sodium_mg": 506.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 179.0,
+      "calories": 204.0,
       "carbs_g": 0.0,
-      "cholesterol_mg": 40.0,
-      "fat_g": 16.0,
+      "cholesterol_mg": 51.0,
+      "fat_g": 18.0,
       "fiber_g": 0.0,
-      "id": "b-3",
+      "id": "sc-bursley-breakfast-4",
       "mealPeriod": "breakfast",
-      "name": "Pork Sausage Patty",
-      "protein_g": 6.0,
+      "name": "Bacon",
+      "protein_g": 13.0,
       "satFat_g": 6.0,
-      "servingSize": "Patty (43g)",
-      "sodium_mg": 284.0,
+      "servingSize": "4 Slices (41g)",
+      "sodium_mg": 638.0,
       "station": "Toast",
       "sugar_g": 0.0,
       "tags": [
@@ -71,48 +95,50 @@
     },
     {
       "allergens": [
-        "Eggs"
+        "Eggs",
+        "Soy"
       ],
       "calories": 163.0,
       "carbs_g": 0.0,
-      "cholesterol_mg": 350.0,
+      "cholesterol_mg": 336.0,
       "fat_g": 12.0,
       "fiber_g": 0.0,
-      "id": "b-4",
+      "id": "sc-bursley-breakfast-5",
       "mealPeriod": "breakfast",
       "name": "Scrambled Eggs",
       "protein_g": 11.0,
       "satFat_g": 4.0,
-      "servingSize": "1/2 cup (84g)",
+      "servingSize": "1/2 cup Serving (84g)",
       "sodium_mg": 116.0,
       "station": "Toast",
       "sugar_g": 0.0,
       "tags": [
-        "Gluten-Free",
-        "Vegetarian"
+        "Vegetarian",
+        "Gluten-Free"
       ],
       "transFat_g": 0.0
     },
     {
       "allergens": [
-        "Eggs",
         "Milk",
-        "Wheat"
+        "Eggs",
+        "Wheat",
+        "Soy"
       ],
-      "calories": 543.0,
-      "carbs_g": 76.0,
-      "cholesterol_mg": 120.0,
-      "fat_g": 22.0,
+      "calories": 759.0,
+      "carbs_g": 38.0,
+      "cholesterol_mg": 15.0,
+      "fat_g": 69.0,
       "fiber_g": 3.0,
-      "id": "b-5",
+      "id": "sc-bursley-breakfast-6",
       "mealPeriod": "breakfast",
-      "name": "French Toast Strata w/ Strawberry",
-      "protein_g": 14.0,
-      "satFat_g": 11.0,
-      "servingSize": "Piece (263g)",
-      "sodium_mg": 446.0,
+      "name": "Dutch Waffle",
+      "protein_g": 4.0,
+      "satFat_g": 7.0,
+      "servingSize": "Waffle (128g)",
+      "sodium_mg": 330.0,
       "station": "Toast",
-      "sugar_g": 46.0,
+      "sugar_g": 12.0,
       "tags": [
         "Vegetarian"
       ],
@@ -127,7 +153,7 @@
       "cholesterol_mg": 0.0,
       "fat_g": 3.0,
       "fiber_g": 2.0,
-      "id": "b-6",
+      "id": "sc-bursley-breakfast-7",
       "mealPeriod": "breakfast",
       "name": "Garden Scrambled Tofu",
       "protein_g": 7.0,
@@ -143,20 +169,139 @@
       "transFat_g": 0.0
     },
     {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 202.0,
+      "carbs_g": 27.0,
+      "cholesterol_mg": 18.0,
+      "fat_g": 9.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-breakfast-8",
+      "mealPeriod": "breakfast",
+      "name": "Cappuccino Chocolate Chip Muffins",
+      "protein_g": 2.0,
+      "satFat_g": 3.0,
+      "servingSize": "Muffin (54g)",
+      "sodium_mg": 145.0,
+      "station": "MBakery",
+      "sugar_g": 17.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Eggs",
+        "Wheat"
+      ],
+      "calories": 164.0,
+      "carbs_g": 23.0,
+      "cholesterol_mg": 17.0,
+      "fat_g": 7.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-breakfast-9",
+      "mealPeriod": "breakfast",
+      "name": "Blueberry Muffins",
+      "protein_g": 2.0,
+      "satFat_g": 1.0,
+      "servingSize": "Muffin (54g)",
+      "sodium_mg": 138.0,
+      "station": "MBakery",
+      "sugar_g": 13.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 563.0,
+      "carbs_g": 49.0,
+      "cholesterol_mg": 142.0,
+      "fat_g": 39.0,
+      "fiber_g": 3.0,
+      "id": "sc-bursley-breakfast-10",
+      "mealPeriod": "breakfast",
+      "name": "Chocolate Croissant",
+      "protein_g": 10.0,
+      "satFat_g": 24.0,
+      "servingSize": "Each (155g)",
+      "sodium_mg": 635.0,
+      "station": "MBakery",
+      "sugar_g": 19.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 1.0
+    },
+    {
       "allergens": [],
-      "calories": 230.0,
-      "carbs_g": 1.0,
-      "cholesterol_mg": 95.0,
-      "fat_g": 6.0,
-      "fiber_g": 0.0,
-      "id": "l-1",
+      "calories": 200.0,
+      "carbs_g": 36.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
+      "fiber_g": 5.0,
+      "id": "sc-bursley-lunch-11",
       "mealPeriod": "lunch",
-      "name": "Grilled Herb Chicken Breast",
-      "protein_g": 41.0,
-      "satFat_g": 1.5,
-      "servingSize": "1 Fillet (140g)",
-      "sodium_mg": 520.0,
-      "station": "Signature",
+      "name": "Oatmeal",
+      "protein_g": 7.0,
+      "satFat_g": 1.0,
+      "servingSize": "Cups (253g)",
+      "sodium_mg": 3.0,
+      "station": "Hot Cereal",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 15.0,
+      "carbs_g": 4.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 0.0,
+      "id": "sc-bursley-lunch-12",
+      "mealPeriod": "lunch",
+      "name": "Brown Sugar",
+      "protein_g": 0.0,
+      "satFat_g": 0.0,
+      "servingSize": "Teaspoon (4g)",
+      "sodium_mg": 0.0,
+      "station": "Hot Cereal",
+      "sugar_g": 4.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 358.0,
+      "carbs_g": 1.0,
+      "cholesterol_mg": 83.0,
+      "fat_g": 27.0,
+      "fiber_g": 0.0,
+      "id": "sc-bursley-lunch-13",
+      "mealPeriod": "lunch",
+      "name": "Halal Churrasco Roast Beef",
+      "protein_g": 28.0,
+      "satFat_g": 9.0,
+      "servingSize": "Piece (113g)",
+      "sodium_mg": 514.0,
+      "station": "Toast",
       "sugar_g": 0.0,
       "tags": [
         "Halal",
@@ -166,44 +311,757 @@
     },
     {
       "allergens": [
-        "Milk",
-        "Wheat"
+        "Soy"
       ],
-      "calories": 340.0,
-      "carbs_g": 56.0,
-      "cholesterol_mg": 15.0,
-      "fat_g": 7.0,
-      "fiber_g": 4.0,
-      "id": "l-2",
+      "calories": 92.0,
+      "carbs_g": 17.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 2.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-14",
       "mealPeriod": "lunch",
-      "name": "Penne Marinara with Parmesan",
-      "protein_g": 12.0,
-      "satFat_g": 2.5,
-      "servingSize": "1 Cup (190g)",
-      "sodium_mg": 610.0,
-      "station": "Pasta",
-      "sugar_g": 7.0,
+      "name": "Hash Browns",
+      "protein_g": 1.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (91g)",
+      "sodium_mg": 138.0,
+      "station": "Toast",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 204.0,
+      "carbs_g": 0.0,
+      "cholesterol_mg": 51.0,
+      "fat_g": 18.0,
+      "fiber_g": 0.0,
+      "id": "sc-bursley-lunch-15",
+      "mealPeriod": "lunch",
+      "name": "Bacon",
+      "protein_g": 13.0,
+      "satFat_g": 6.0,
+      "servingSize": "4 Slices (41g)",
+      "sodium_mg": 638.0,
+      "station": "Toast",
+      "sugar_g": 0.0,
+      "tags": [
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Eggs",
+        "Soy"
+      ],
+      "calories": 163.0,
+      "carbs_g": 0.0,
+      "cholesterol_mg": 336.0,
+      "fat_g": 12.0,
+      "fiber_g": 0.0,
+      "id": "sc-bursley-lunch-16",
+      "mealPeriod": "lunch",
+      "name": "Scrambled Eggs",
+      "protein_g": 11.0,
+      "satFat_g": 4.0,
+      "servingSize": "1/2 cup Serving (84g)",
+      "sodium_mg": 116.0,
+      "station": "Toast",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegetarian",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 254.0,
+      "carbs_g": 32.0,
+      "cholesterol_mg": 120.0,
+      "fat_g": 10.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-17",
+      "mealPeriod": "lunch",
+      "name": "Deep Fried French Toast Sticks",
+      "protein_g": 8.0,
+      "satFat_g": 2.0,
+      "servingSize": "4 Sticks (100g)",
+      "sodium_mg": 355.0,
+      "station": "Toast",
+      "sugar_g": 10.0,
       "tags": [
         "Vegetarian"
       ],
       "transFat_g": 0.0
     },
     {
+      "allergens": [
+        "Soy"
+      ],
+      "calories": 74.0,
+      "carbs_g": 6.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-lunch-18",
+      "mealPeriod": "lunch",
+      "name": "Garden Scrambled Tofu",
+      "protein_g": 7.0,
+      "satFat_g": 1.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 470.0,
+      "station": "Toast",
+      "sugar_g": 3.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
       "allergens": [],
-      "calories": 310.0,
-      "carbs_g": 3.0,
-      "cholesterol_mg": 135.0,
-      "fat_g": 18.0,
+      "calories": 80.0,
+      "carbs_g": 17.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-lunch-19",
+      "mealPeriod": "lunch",
+      "name": "Vegetable Rice Soup",
+      "protein_g": 2.0,
+      "satFat_g": 0.0,
+      "servingSize": "8 oz Cup (227g)",
+      "sodium_mg": 491.0,
+      "station": "Soup",
+      "sugar_g": 4.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 61.0,
+      "carbs_g": 9.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
       "fiber_g": 0.0,
-      "id": "d-1",
-      "mealPeriod": "dinner",
-      "name": "Roasted Garlic Chicken Thighs",
-      "protein_g": 34.0,
-      "satFat_g": 5.0,
-      "servingSize": "2 Pieces (165g)",
-      "sodium_mg": 680.0,
-      "station": "Homestyle",
+      "id": "sc-bursley-lunch-20",
+      "mealPeriod": "lunch",
+      "name": "Oyster Crackers",
+      "protein_g": 1.0,
+      "satFat_g": 0.0,
+      "servingSize": ".5 oz Serving (14g)",
+      "sodium_mg": 142.0,
+      "station": "Soup",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 26.0,
+      "carbs_g": 4.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 1.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-21",
+      "mealPeriod": "lunch",
+      "name": "Firecracker Chickpea Garnish",
+      "protein_g": 1.0,
+      "satFat_g": 0.0,
+      "servingSize": "1 oz. Serving (28g)",
+      "sodium_mg": 50.0,
+      "station": "24 Carrots",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 76.0,
+      "carbs_g": 15.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 5.0,
+      "id": "sc-bursley-lunch-22",
+      "mealPeriod": "lunch",
+      "name": "Green Peas",
+      "protein_g": 5.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 0.0,
+      "station": "24 Carrots",
+      "sugar_g": 5.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 94.0,
+      "carbs_g": 19.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 1.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-23",
+      "mealPeriod": "lunch",
+      "name": "Southwest Rice",
+      "protein_g": 2.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 275.0,
+      "station": "24 Carrots",
       "sugar_g": 1.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 8.0,
+      "carbs_g": 2.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-24",
+      "mealPeriod": "lunch",
+      "name": "Fresh Pico De Gallo",
+      "protein_g": 0.0,
+      "satFat_g": 0.0,
+      "servingSize": "1 oz Serving (28g)",
+      "sodium_mg": 1.0,
+      "station": "24 Carrots",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 66.0,
+      "carbs_g": 3.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 6.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-25",
+      "mealPeriod": "lunch",
+      "name": "Guacamole",
+      "protein_g": 0.0,
+      "satFat_g": 1.0,
+      "servingSize": "1 oz Serving (28g)",
+      "sodium_mg": 113.0,
+      "station": "24 Carrots",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat"
+      ],
+      "calories": 521.0,
+      "carbs_g": 22.0,
+      "cholesterol_mg": 142.0,
+      "fat_g": 37.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-lunch-26",
+      "mealPeriod": "lunch",
+      "name": "White Lamb Pasta Bake Halal",
+      "protein_g": 21.0,
+      "satFat_g": 22.0,
+      "servingSize": "8 oz Serving (227g)",
+      "sodium_mg": 732.0,
+      "station": "Halal",
+      "sugar_g": 4.0,
+      "tags": [
+        "Halal"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 16.0,
+      "carbs_g": 3.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-27",
+      "mealPeriod": "lunch",
+      "name": "Roasted Cauliflower",
+      "protein_g": 1.0,
+      "satFat_g": 0.0,
+      "servingSize": "2 oz (57g)",
+      "sodium_mg": 19.0,
+      "station": "Halal",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 139.0,
+      "carbs_g": 15.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 8.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-28",
+      "mealPeriod": "lunch",
+      "name": "Garlic Bread",
+      "protein_g": 3.0,
+      "satFat_g": 2.0,
+      "servingSize": "Piece (40g)",
+      "sodium_mg": 198.0,
+      "station": "Halal",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 316.0,
+      "carbs_g": 33.0,
+      "cholesterol_mg": 99.0,
+      "fat_g": 10.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-lunch-29",
+      "mealPeriod": "lunch",
+      "name": "Vegetarian Breakfast Pizza",
+      "protein_g": 16.0,
+      "satFat_g": 5.0,
+      "servingSize": "Slice (143g)",
+      "sodium_mg": 673.0,
+      "station": "Pizziti",
+      "sugar_g": 2.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 227.0,
+      "carbs_g": 22.0,
+      "cholesterol_mg": 26.0,
+      "fat_g": 9.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-30",
+      "mealPeriod": "lunch",
+      "name": "Garlic Cheese Bread",
+      "protein_g": 9.0,
+      "satFat_g": 5.0,
+      "servingSize": "Piece (70g)",
+      "sodium_mg": 386.0,
+      "station": "Pizziti",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 311.0,
+      "carbs_g": 33.0,
+      "cholesterol_mg": 28.0,
+      "fat_g": 11.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-lunch-31",
+      "mealPeriod": "lunch",
+      "name": "Pepperoni Pizza",
+      "protein_g": 13.0,
+      "satFat_g": 4.0,
+      "servingSize": "Slice (113g)",
+      "sodium_mg": 647.0,
+      "station": "Pizziti",
+      "sugar_g": 2.0,
+      "tags": [
+        "Halal"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 283.0,
+      "carbs_g": 33.0,
+      "cholesterol_mg": 21.0,
+      "fat_g": 8.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-lunch-32",
+      "mealPeriod": "lunch",
+      "name": "Cheese Pizza",
+      "protein_g": 12.0,
+      "satFat_g": 3.0,
+      "servingSize": "Slice (105g)",
+      "sodium_mg": 540.0,
+      "station": "Pizziti",
+      "sugar_g": 2.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 111.0,
+      "carbs_g": 21.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-33",
+      "mealPeriod": "lunch",
+      "name": "Lemon Gem Cookie",
+      "protein_g": 2.0,
+      "satFat_g": 1.0,
+      "servingSize": "Cookie (32g)",
+      "sodium_mg": 163.0,
+      "station": "MBakery",
+      "sugar_g": 11.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 380.0,
+      "carbs_g": 55.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 16.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-34",
+      "mealPeriod": "lunch",
+      "name": "Vegan Tuxedo Cake",
+      "protein_g": 4.0,
+      "satFat_g": 4.0,
+      "servingSize": "Piece (123g)",
+      "sodium_mg": 538.0,
+      "station": "MBakery",
+      "sugar_g": 41.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Tree Nuts",
+        "Peanuts",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 162.0,
+      "carbs_g": 20.0,
+      "cholesterol_mg": 10.0,
+      "fat_g": 8.0,
+      "fiber_g": 0.0,
+      "id": "sc-bursley-lunch-35",
+      "mealPeriod": "lunch",
+      "name": "White Chocolate Macadamia Nut Cookies",
+      "protein_g": 2.0,
+      "satFat_g": 3.0,
+      "servingSize": "Cookie (35g)",
+      "sodium_mg": 117.0,
+      "station": "MBakery",
+      "sugar_g": 13.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 152.0,
+      "carbs_g": 21.0,
+      "cholesterol_mg": 5.0,
+      "fat_g": 7.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-lunch-36",
+      "mealPeriod": "lunch",
+      "name": "Chocolate Chunk Cookies",
+      "protein_g": 2.0,
+      "satFat_g": 3.0,
+      "servingSize": "Cookie (35g)",
+      "sodium_mg": 117.0,
+      "station": "MBakery",
+      "sugar_g": 13.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat"
+      ],
+      "calories": 274.0,
+      "carbs_g": 12.0,
+      "cholesterol_mg": 66.0,
+      "fat_g": 20.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-37",
+      "mealPeriod": "dinner",
+      "name": "Broccoli Cheddar Soup",
+      "protein_g": 12.0,
+      "satFat_g": 12.0,
+      "servingSize": "8 oz Cup (227g)",
+      "sodium_mg": 495.0,
+      "station": "Soup",
+      "sugar_g": 4.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 61.0,
+      "carbs_g": 9.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
+      "fiber_g": 0.0,
+      "id": "sc-bursley-dinner-38",
+      "mealPeriod": "dinner",
+      "name": "Oyster Crackers",
+      "protein_g": 1.0,
+      "satFat_g": 0.0,
+      "servingSize": ".5 oz Serving (14g)",
+      "sodium_mg": 142.0,
+      "station": "Soup",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 234.0,
+      "carbs_g": 7.0,
+      "cholesterol_mg": 97.0,
+      "fat_g": 16.0,
+      "fiber_g": 0.0,
+      "id": "sc-bursley-dinner-39",
+      "mealPeriod": "dinner",
+      "name": "Chicken Wings",
+      "protein_g": 16.0,
+      "satFat_g": 4.0,
+      "servingSize": "3 Drummies (113g)",
+      "sodium_mg": 764.0,
+      "station": "Signature Maize",
+      "sugar_g": 0.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 83.0,
+      "carbs_g": 11.0,
+      "cholesterol_mg": 6.0,
+      "fat_g": 4.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-40",
+      "mealPeriod": "dinner",
+      "name": "Garlic Mashed Potatoes w/ Gravy",
+      "protein_g": 2.0,
+      "satFat_g": 2.0,
+      "servingSize": "1/2 Cup (79g)",
+      "sodium_mg": 174.0,
+      "station": "Signature Maize",
+      "sugar_g": 2.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 80.0,
+      "carbs_g": 12.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
+      "fiber_g": 5.0,
+      "id": "sc-bursley-dinner-41",
+      "mealPeriod": "dinner",
+      "name": "Sauteed Green Beans",
+      "protein_g": 3.0,
+      "satFat_g": 0.0,
+      "servingSize": "6 oz Serving (170g)",
+      "sodium_mg": 84.0,
+      "station": "Signature Maize",
+      "sugar_g": 5.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 226.0,
+      "carbs_g": 17.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 13.0,
+      "fiber_g": 3.0,
+      "id": "sc-bursley-dinner-42",
+      "mealPeriod": "dinner",
+      "name": "General Tso's Tofu",
+      "protein_g": 12.0,
+      "satFat_g": 2.0,
+      "servingSize": "1/2 Cup (142g)",
+      "sodium_mg": 552.0,
+      "station": "24 Carrots",
+      "sugar_g": 10.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 167.0,
+      "carbs_g": 39.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-43",
+      "mealPeriod": "dinner",
+      "name": "Medium Grain Rice",
+      "protein_g": 3.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 379.0,
+      "station": "24 Carrots",
+      "sugar_g": 0.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 9.0,
+      "carbs_g": 2.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-44",
+      "mealPeriod": "dinner",
+      "name": "Chopped Green Onions",
+      "protein_g": 1.0,
+      "satFat_g": 0.0,
+      "servingSize": "Ounce (28g)",
+      "sodium_mg": 5.0,
+      "station": "24 Carrots",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 162.0,
+      "carbs_g": 2.0,
+      "cholesterol_mg": 62.0,
+      "fat_g": 8.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-45",
+      "mealPeriod": "dinner",
+      "name": "Smoked Spicy Brisket",
+      "protein_g": 21.0,
+      "satFat_g": 3.0,
+      "servingSize": "4 oz Serving (113g)",
+      "sodium_mg": 549.0,
+      "station": "Halal",
+      "sugar_g": 0.0,
       "tags": [
         "Halal",
         "Gluten-Free"
@@ -212,28 +1070,275 @@
     },
     {
       "allergens": [],
-      "calories": 27.0,
-      "carbs_g": 5.6,
+      "calories": 167.0,
+      "carbs_g": 39.0,
       "cholesterol_mg": 0.0,
-      "fat_g": 0.3,
-      "fiber_g": 2.4,
-      "id": "d-2",
+      "fat_g": 0.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-46",
       "mealPeriod": "dinner",
-      "name": "Steamed Broccoli Florets",
-      "protein_g": 1.9,
+      "name": "Medium Grain Rice",
+      "protein_g": 3.0,
       "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (78g)",
-      "sodium_mg": 32.0,
-      "station": "Homestyle",
-      "sugar_g": 1.1,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 379.0,
+      "station": "Halal",
+      "sugar_g": 0.0,
       "tags": [
         "Vegan",
         "Gluten-Free"
       ],
       "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 58.0,
+      "carbs_g": 15.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 0.0,
+      "fiber_g": 0.0,
+      "id": "sc-bursley-dinner-47",
+      "mealPeriod": "dinner",
+      "name": "Sweet and Spicy Plum Sauce",
+      "protein_g": 0.0,
+      "satFat_g": 0.0,
+      "servingSize": "Ounce (28g)",
+      "sodium_mg": 328.0,
+      "station": "Halal",
+      "sugar_g": 13.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 63.0,
+      "carbs_g": 9.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-dinner-48",
+      "mealPeriod": "dinner",
+      "name": "Vegetable Slaw",
+      "protein_g": 1.0,
+      "satFat_g": 0.0,
+      "servingSize": "1/2 Cup (91g)",
+      "sodium_mg": 220.0,
+      "station": "Halal",
+      "sugar_g": 7.0,
+      "tags": [
+        "Vegan",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 375.0,
+      "carbs_g": 33.0,
+      "cholesterol_mg": 46.0,
+      "fat_g": 17.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-dinner-49",
+      "mealPeriod": "dinner",
+      "name": "Three Meat Pizza",
+      "protein_g": 16.0,
+      "satFat_g": 7.0,
+      "servingSize": "Slice (128g)",
+      "sodium_mg": 933.0,
+      "station": "Pizziti",
+      "sugar_g": 2.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 227.0,
+      "carbs_g": 22.0,
+      "cholesterol_mg": 26.0,
+      "fat_g": 9.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-50",
+      "mealPeriod": "dinner",
+      "name": "Garlic Cheese Bread",
+      "protein_g": 9.0,
+      "satFat_g": 5.0,
+      "servingSize": "Piece (70g)",
+      "sodium_mg": 386.0,
+      "station": "Pizziti",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 311.0,
+      "carbs_g": 33.0,
+      "cholesterol_mg": 28.0,
+      "fat_g": 11.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-dinner-51",
+      "mealPeriod": "dinner",
+      "name": "Pepperoni Pizza",
+      "protein_g": 13.0,
+      "satFat_g": 4.0,
+      "servingSize": "Slice (113g)",
+      "sodium_mg": 647.0,
+      "station": "Pizziti",
+      "sugar_g": 2.0,
+      "tags": [
+        "Halal"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Eggs",
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 283.0,
+      "carbs_g": 33.0,
+      "cholesterol_mg": 21.0,
+      "fat_g": 8.0,
+      "fiber_g": 2.0,
+      "id": "sc-bursley-dinner-52",
+      "mealPeriod": "dinner",
+      "name": "Cheese Pizza",
+      "protein_g": 12.0,
+      "satFat_g": 3.0,
+      "servingSize": "Slice (105g)",
+      "sodium_mg": 540.0,
+      "station": "Pizziti",
+      "sugar_g": 2.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 281.0,
+      "carbs_g": 17.0,
+      "cholesterol_mg": 73.0,
+      "fat_g": 14.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-53",
+      "mealPeriod": "dinner",
+      "name": "Beef and Mushroom Blended Burger",
+      "protein_g": 21.0,
+      "satFat_g": 5.0,
+      "servingSize": "Hamburger (120g)",
+      "sodium_mg": 242.0,
+      "station": "Wild Fire Maize",
+      "sugar_g": 2.0,
+      "tags": [
+        "Halal"
+      ],
+      "transFat_g": 1.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat",
+        "Soy",
+        "Sesame"
+      ],
+      "calories": 331.0,
+      "carbs_g": 18.0,
+      "cholesterol_mg": 86.0,
+      "fat_g": 18.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-54",
+      "mealPeriod": "dinner",
+      "name": "Beef & Mushroom Blend Burger w/ American",
+      "protein_g": 24.0,
+      "satFat_g": 8.0,
+      "servingSize": "Hamburger (134g)",
+      "sodium_mg": 495.0,
+      "station": "Wild Fire Maize",
+      "sugar_g": 2.0,
+      "tags": [
+        "Halal"
+      ],
+      "transFat_g": 1.0
+    },
+    {
+      "allergens": [
+        "Wheat"
+      ],
+      "calories": 297.0,
+      "carbs_g": 27.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 22.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-55",
+      "mealPeriod": "dinner",
+      "name": "Seasoned Curly Fries",
+      "protein_g": 3.0,
+      "satFat_g": 2.0,
+      "servingSize": "1/2 Cup (113g)",
+      "sodium_mg": 480.0,
+      "station": "Wild Fire Maize",
+      "sugar_g": 1.0,
+      "tags": [
+        "Vegan"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Wheat",
+        "Soy"
+      ],
+      "calories": 111.0,
+      "carbs_g": 21.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 3.0,
+      "fiber_g": 1.0,
+      "id": "sc-bursley-dinner-56",
+      "mealPeriod": "dinner",
+      "name": "Lemon Gem Cookie",
+      "protein_g": 2.0,
+      "satFat_g": 1.0,
+      "servingSize": "Cookie (32g)",
+      "sodium_mg": 163.0,
+      "station": "MBakery",
+      "sugar_g": 11.0,
+      "tags": [
+        "Vegan",
+        "Vegetarian",
+        "Halal",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
     }
   ],
-  "lastUpdated": "2026-12-18T14:44:14Z",
+  "lastUpdated": "2026-12-19T13:53:03Z",
   "project": "SodiumController",
-  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/bursley/?menuDate=2026-12-18"
+  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/bursley/?menuDate=2026-12-19"
 }
