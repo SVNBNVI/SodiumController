@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "hall": "Markley Dining Hall",
   "hallSlug": "markley",
   "isFallback": true,
@@ -145,7 +145,7 @@
       "transFat_g": 0.0
     }
   ],
-  "lastUpdated": "2026-12-20T14:06:50Z",
+  "lastUpdated": "2026-12-21T17:38:11Z",
   "project": "SodiumController",
-  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/markley/?menuDate=2026-12-20"
+  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/markley/?menuDate=2026-12-21"
 }
