@@ -1,783 +1,30 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "hall": "Mosher-Jordan Dining Hall",
   "hallSlug": "mosher-jordan",
-  "isFallback": false,
-  "itemCount": 39,
+  "isFallback": true,
+  "itemCount": 6,
   "items": [
     {
-      "allergens": [],
-      "calories": 179.0,
-      "carbs_g": 32.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 3.0,
-      "fiber_g": 5.0,
-      "id": "sc-mosher-jordan-breakfast-1",
-      "mealPeriod": "breakfast",
-      "name": "Oatmeal",
-      "protein_g": 6.0,
-      "satFat_g": 1.0,
-      "servingSize": "Cup (227g)",
-      "sodium_mg": 3.0,
-      "station": "Hot Cereal",
-      "sugar_g": 1.0,
-      "tags": [
-        "Vegan"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 16.0,
-      "carbs_g": 3.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-breakfast-2",
-      "mealPeriod": "breakfast",
-      "name": "Roasted Cauliflower",
-      "protein_g": 1.0,
-      "satFat_g": 0.0,
-      "servingSize": "2 oz (57g)",
-      "sodium_mg": 19.0,
-      "station": "Toast",
-      "sugar_g": 1.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Soy"
-      ],
-      "calories": 92.0,
-      "carbs_g": 17.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 2.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-breakfast-3",
-      "mealPeriod": "breakfast",
-      "name": "Hash Browns",
-      "protein_g": 1.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (91g)",
-      "sodium_mg": 138.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
       "allergens": [
         "Eggs",
-        "Soy"
-      ],
-      "calories": 163.0,
-      "carbs_g": 0.0,
-      "cholesterol_mg": 336.0,
-      "fat_g": 12.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-breakfast-4",
-      "mealPeriod": "breakfast",
-      "name": "Scrambled Eggs",
-      "protein_g": 11.0,
-      "satFat_g": 4.0,
-      "servingSize": "1/2 Cup (84g)",
-      "sodium_mg": 116.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegetarian",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Soy"
-      ],
-      "calories": 134.0,
-      "carbs_g": 7.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 8.0,
-      "fiber_g": 2.0,
-      "id": "sc-mosher-jordan-breakfast-5",
-      "mealPeriod": "breakfast",
-      "name": "Bruschetta Tofu Scramble",
-      "protein_g": 11.0,
-      "satFat_g": 1.0,
-      "servingSize": "1/2 cup (95g)",
-      "sodium_mg": 368.0,
-      "station": "Toast",
-      "sugar_g": 2.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 179.0,
-      "carbs_g": 0.0,
-      "cholesterol_mg": 30.0,
-      "fat_g": 16.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-breakfast-6",
-      "mealPeriod": "breakfast",
-      "name": "Pork Sausage Patty",
-      "protein_g": 6.0,
-      "satFat_g": 6.0,
-      "servingSize": "Patty (43g)",
-      "sodium_mg": 284.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
         "Milk",
-        "Eggs",
         "Wheat",
         "Soy"
       ],
-      "calories": 759.0,
-      "carbs_g": 38.0,
-      "cholesterol_mg": 15.0,
-      "fat_g": 69.0,
-      "fiber_g": 3.0,
-      "id": "sc-mosher-jordan-breakfast-7",
-      "mealPeriod": "breakfast",
-      "name": "Dutch Waffle",
-      "protein_g": 4.0,
-      "satFat_g": 7.0,
-      "servingSize": "Waffle (128g)",
-      "sodium_mg": 330.0,
-      "station": "Toast",
-      "sugar_g": 12.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 11.0,
-      "carbs_g": 3.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-breakfast-8",
-      "mealPeriod": "breakfast",
-      "name": "Powdered Sugar",
-      "protein_g": 0.0,
-      "satFat_g": 0.0,
-      "servingSize": "Teaspoon (3g)",
-      "sodium_mg": 0.0,
-      "station": "Toast",
-      "sugar_g": 3.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Eggs",
-        "Wheat"
-      ],
-      "calories": 181.0,
-      "carbs_g": 23.0,
-      "cholesterol_mg": 17.0,
-      "fat_g": 9.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-breakfast-9",
-      "mealPeriod": "breakfast",
-      "name": "Lemon Poppyseed Muffins",
-      "protein_g": 2.0,
-      "satFat_g": 2.0,
-      "servingSize": "Muffin (54g)",
-      "sodium_mg": 138.0,
-      "station": "MBakery",
-      "sugar_g": 13.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat"
-      ],
-      "calories": 181.0,
-      "carbs_g": 23.0,
-      "cholesterol_mg": 22.0,
-      "fat_g": 9.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-breakfast-10",
-      "mealPeriod": "breakfast",
-      "name": "Apple Cinnamon Muffins",
-      "protein_g": 2.0,
-      "satFat_g": 2.0,
-      "servingSize": "Muffin (54g)",
-      "sodium_mg": 172.0,
-      "station": "MBakery",
-      "sugar_g": 12.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 179.0,
-      "carbs_g": 32.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 3.0,
-      "fiber_g": 5.0,
-      "id": "sc-mosher-jordan-lunch-11",
-      "mealPeriod": "lunch",
-      "name": "Oatmeal",
-      "protein_g": 6.0,
-      "satFat_g": 1.0,
-      "servingSize": "Cup (227g)",
-      "sodium_mg": 3.0,
-      "station": "Hot Cereal",
-      "sugar_g": 1.0,
-      "tags": [
-        "Vegan"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 16.0,
-      "carbs_g": 3.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-lunch-12",
-      "mealPeriod": "lunch",
-      "name": "Roasted Cauliflower",
-      "protein_g": 1.0,
-      "satFat_g": 0.0,
-      "servingSize": "2 oz (57g)",
-      "sodium_mg": 19.0,
-      "station": "Toast",
-      "sugar_g": 1.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Soy"
-      ],
-      "calories": 134.0,
-      "carbs_g": 7.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 8.0,
-      "fiber_g": 2.0,
-      "id": "sc-mosher-jordan-lunch-13",
-      "mealPeriod": "lunch",
-      "name": "Bruschetta Tofu Scramble",
-      "protein_g": 11.0,
-      "satFat_g": 1.0,
-      "servingSize": "1/2 cup (95g)",
-      "sodium_mg": 368.0,
-      "station": "Toast",
-      "sugar_g": 2.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Soy"
-      ],
-      "calories": 92.0,
-      "carbs_g": 17.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 2.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-lunch-14",
-      "mealPeriod": "lunch",
-      "name": "Hash Browns",
-      "protein_g": 1.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (91g)",
-      "sodium_mg": 138.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Eggs",
-        "Soy"
-      ],
-      "calories": 163.0,
-      "carbs_g": 0.0,
-      "cholesterol_mg": 336.0,
-      "fat_g": 12.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-lunch-15",
-      "mealPeriod": "lunch",
-      "name": "Scrambled Eggs",
-      "protein_g": 11.0,
-      "satFat_g": 4.0,
-      "servingSize": "1/2 Cup (84g)",
-      "sodium_mg": 116.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegetarian",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 179.0,
-      "carbs_g": 0.0,
-      "cholesterol_mg": 30.0,
-      "fat_g": 16.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-lunch-16",
-      "mealPeriod": "lunch",
-      "name": "Pork Sausage Patty",
-      "protein_g": 6.0,
-      "satFat_g": 6.0,
-      "servingSize": "Patty (43g)",
-      "sodium_mg": 284.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 759.0,
-      "carbs_g": 38.0,
-      "cholesterol_mg": 15.0,
-      "fat_g": 69.0,
-      "fiber_g": 3.0,
-      "id": "sc-mosher-jordan-lunch-17",
-      "mealPeriod": "lunch",
-      "name": "Dutch Waffle",
-      "protein_g": 4.0,
-      "satFat_g": 7.0,
-      "servingSize": "Waffle (128g)",
-      "sodium_mg": 330.0,
-      "station": "Toast",
-      "sugar_g": 12.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 11.0,
-      "carbs_g": 3.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-lunch-18",
-      "mealPeriod": "lunch",
-      "name": "Powdered Sugar",
-      "protein_g": 0.0,
-      "satFat_g": 0.0,
-      "servingSize": "Teaspoon (3g)",
-      "sodium_mg": 0.0,
-      "station": "Toast",
-      "sugar_g": 3.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Eggs",
-        "Wheat"
-      ],
-      "calories": 103.0,
-      "carbs_g": 13.0,
-      "cholesterol_mg": 33.0,
-      "fat_g": 3.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-lunch-19",
-      "mealPeriod": "lunch",
-      "name": "Chicken Noodle Soup",
-      "protein_g": 6.0,
-      "satFat_g": 0.0,
-      "servingSize": "Cup (247g)",
-      "sodium_mg": 574.0,
-      "station": "Soup",
-      "sugar_g": 2.0,
-      "tags": [],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Soy"
-      ],
-      "calories": 115.0,
-      "carbs_g": 2.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 8.0,
-      "fiber_g": 2.0,
-      "id": "sc-mosher-jordan-lunch-20",
-      "mealPeriod": "lunch",
-      "name": "Lemon Baked Tofu",
-      "protein_g": 10.0,
-      "satFat_g": 1.0,
-      "servingSize": "3 oz Piece (71g)",
-      "sodium_mg": 143.0,
-      "station": "24 Carrots",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 122.0,
-      "carbs_g": 24.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 2.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-lunch-21",
-      "mealPeriod": "lunch",
-      "name": "Rice Pilaf",
-      "protein_g": 3.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 183.0,
-      "station": "24 Carrots",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 37.0,
-      "carbs_g": 7.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 3.0,
-      "id": "sc-mosher-jordan-lunch-22",
-      "mealPeriod": "lunch",
-      "name": "Steamed Broccoli",
-      "protein_g": 3.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 36.0,
-      "station": "24 Carrots",
-      "sugar_g": 2.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 154.0,
-      "carbs_g": 0.0,
-      "cholesterol_mg": 0.0,
+      "calories": 310.0,
+      "carbs_g": 45.0,
+      "cholesterol_mg": 55.0,
       "fat_g": 11.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-lunch-23",
-      "mealPeriod": "lunch",
-      "name": "Lemon Roasted Chicken",
-      "protein_g": 14.0,
-      "satFat_g": 3.0,
-      "servingSize": "3 oz (85g)",
-      "sodium_mg": 104.0,
-      "station": "Halal",
-      "sugar_g": 0.0,
-      "tags": [
-        "Halal",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 122.0,
-      "carbs_g": 24.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 2.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-lunch-24",
-      "mealPeriod": "lunch",
-      "name": "Rice Pilaf",
-      "protein_g": 3.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 183.0,
-      "station": "Halal",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 37.0,
-      "carbs_g": 7.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 3.0,
-      "id": "sc-mosher-jordan-lunch-25",
-      "mealPeriod": "lunch",
-      "name": "Steamed Broccoli",
-      "protein_g": 3.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 36.0,
-      "station": "Halal",
-      "sugar_g": 2.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 311.0,
-      "carbs_g": 33.0,
-      "cholesterol_mg": 28.0,
-      "fat_g": 11.0,
-      "fiber_g": 2.0,
-      "id": "sc-mosher-jordan-lunch-26",
-      "mealPeriod": "lunch",
-      "name": "Pepperoni Pizza",
-      "protein_g": 13.0,
+      "fiber_g": 1.5,
+      "id": "mj-b-1",
+      "mealPeriod": "breakfast",
+      "name": "Belgian Waffle",
+      "protein_g": 8.0,
       "satFat_g": 4.0,
-      "servingSize": "Slice (113g)",
-      "sodium_mg": 647.0,
-      "station": "Pizziti",
-      "sugar_g": 2.0,
-      "tags": [
-        "Halal"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 283.0,
-      "carbs_g": 33.0,
-      "cholesterol_mg": 21.0,
-      "fat_g": 8.0,
-      "fiber_g": 2.0,
-      "id": "sc-mosher-jordan-lunch-27",
-      "mealPeriod": "lunch",
-      "name": "Cheese Pizza",
-      "protein_g": 12.0,
-      "satFat_g": 3.0,
-      "servingSize": "Slice (105g)",
-      "sodium_mg": 540.0,
-      "station": "Pizziti",
-      "sugar_g": 2.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 335.0,
-      "carbs_g": 23.0,
-      "cholesterol_mg": 93.0,
-      "fat_g": 15.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-lunch-28",
-      "mealPeriod": "lunch",
-      "name": "Beef and Mushroom Blended Burger",
-      "protein_g": 25.0,
-      "satFat_g": 7.0,
-      "servingSize": "Hamburger (130g)",
-      "sodium_mg": 186.0,
-      "station": "Kings Hawaiian Grill",
-      "sugar_g": 8.0,
-      "tags": [
-        "Halal"
-      ],
-      "transFat_g": 1.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 462.0,
-      "carbs_g": 25.0,
-      "cholesterol_mg": 125.0,
-      "fat_g": 27.0,
-      "fiber_g": 2.0,
-      "id": "sc-mosher-jordan-lunch-29",
-      "mealPeriod": "lunch",
-      "name": "Beef & Mushroom Blended Burger w/ Cheese",
-      "protein_g": 31.0,
-      "satFat_g": 13.0,
-      "servingSize": "Hamburger (166g)",
-      "sodium_mg": 818.0,
-      "station": "Kings Hawaiian Grill",
-      "sugar_g": 9.0,
-      "tags": [
-        "Halal"
-      ],
-      "transFat_g": 1.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 192.0,
-      "carbs_g": 5.0,
-      "cholesterol_mg": 61.0,
-      "fat_g": 13.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-lunch-30",
-      "mealPeriod": "lunch",
-      "name": "Chicken & Beef Meatballs",
-      "protein_g": 13.0,
-      "satFat_g": 5.0,
-      "servingSize": "3 Meatballs (85g)",
-      "sodium_mg": 597.0,
-      "station": "Kings Hawaiian Grill",
-      "sugar_g": 0.0,
-      "tags": [
-        "Halal"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 138.0,
-      "carbs_g": 23.0,
-      "cholesterol_mg": 20.0,
-      "fat_g": 4.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-lunch-31",
-      "mealPeriod": "lunch",
-      "name": "King's Hawaiian Bun",
-      "protein_g": 4.0,
-      "satFat_g": 2.0,
-      "servingSize": "Bun (45g)",
-      "sodium_mg": 118.0,
-      "station": "Kings Hawaiian Grill",
-      "sugar_g": 8.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 64.0,
-      "carbs_g": 10.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 3.0,
-      "fiber_g": 2.0,
-      "id": "sc-mosher-jordan-lunch-32",
-      "mealPeriod": "lunch",
-      "name": "Marinara Sauce",
-      "protein_g": 2.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 345.0,
-      "station": "Kings Hawaiian Grill",
-      "sugar_g": 5.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 390.0,
-      "carbs_g": 41.0,
-      "cholesterol_mg": 20.0,
-      "fat_g": 21.0,
-      "fiber_g": 4.0,
-      "id": "sc-mosher-jordan-lunch-33",
-      "mealPeriod": "lunch",
-      "name": "Crispy Veggie Patty on Hawaiian Bun",
-      "protein_g": 13.0,
-      "satFat_g": 4.0,
-      "servingSize": "Sandwich (120g)",
-      "sodium_mg": 408.0,
-      "station": "Kings Hawaiian Grill",
+      "servingSize": "1 Waffle (110g)",
+      "sodium_mg": 480.0,
+      "station": "Waffle Bar",
       "sugar_g": 10.0,
       "tags": [
         "Vegetarian"
@@ -786,156 +33,118 @@
     },
     {
       "allergens": [],
-      "calories": 170.0,
-      "carbs_g": 15.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 12.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-lunch-34",
-      "mealPeriod": "lunch",
-      "name": "Seasoned Fries",
-      "protein_g": 2.0,
-      "satFat_g": 1.0,
-      "servingSize": "1/2 Cup (77g)",
-      "sodium_mg": 147.0,
-      "station": "Kings Hawaiian Grill",
+      "calories": 110.0,
+      "carbs_g": 1.0,
+      "cholesterol_mg": 45.0,
+      "fat_g": 7.0,
+      "fiber_g": 0.0,
+      "id": "mj-b-2",
+      "mealPeriod": "breakfast",
+      "name": "Turkey Sausage Links",
+      "protein_g": 10.0,
+      "satFat_g": 2.0,
+      "servingSize": "2 Links (56g)",
+      "sodium_mg": 410.0,
+      "station": "Marketplace",
       "sugar_g": 0.0,
       "tags": [
-        "Vegan"
+        "Gluten-Free"
       ],
       "transFat_g": 0.0
     },
     {
       "allergens": [
         "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
+        "Wheat"
       ],
-      "calories": 301.0,
-      "carbs_g": 43.0,
-      "cholesterol_mg": 80.0,
-      "fat_g": 12.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-lunch-35",
-      "mealPeriod": "lunch",
-      "name": "Key Lime Pie",
-      "protein_g": 6.0,
-      "satFat_g": 7.0,
-      "servingSize": "Slice (137g)",
-      "sodium_mg": 185.0,
-      "station": "MBakery",
-      "sugar_g": 35.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 296.0,
-      "carbs_g": 33.0,
-      "cholesterol_mg": 79.0,
-      "fat_g": 18.0,
-      "fiber_g": 0.0,
-      "id": "sc-mosher-jordan-lunch-36",
-      "mealPeriod": "lunch",
-      "name": "Mango Cheesecake",
-      "protein_g": 4.0,
-      "satFat_g": 11.0,
-      "servingSize": "Piece (88g)",
-      "sodium_mg": 155.0,
-      "station": "MBakery",
-      "sugar_g": 28.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 366.0,
-      "carbs_g": 49.0,
-      "cholesterol_mg": 50.0,
-      "fat_g": 17.0,
-      "fiber_g": 1.0,
-      "id": "sc-mosher-jordan-lunch-37",
-      "mealPeriod": "lunch",
-      "name": "Caramel Apple Cake",
-      "protein_g": 4.0,
-      "satFat_g": 9.0,
-      "servingSize": "Piece (111g)",
-      "sodium_mg": 355.0,
-      "station": "MBakery",
-      "sugar_g": 36.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 276.0,
-      "carbs_g": 45.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 10.0,
+      "calories": 295.0,
+      "carbs_g": 36.0,
+      "cholesterol_mg": 25.0,
+      "fat_g": 11.0,
       "fiber_g": 2.0,
-      "id": "sc-mosher-jordan-lunch-38",
+      "id": "mj-l-1",
       "mealPeriod": "lunch",
-      "name": "Triple Berry Crisp",
-      "protein_g": 2.0,
+      "name": "Wood-Fired Margherita Pizza",
+      "protein_g": 13.0,
       "satFat_g": 5.0,
-      "servingSize": "Serving (130g)",
-      "sodium_mg": 241.0,
-      "station": "MBakery",
-      "sugar_g": 26.0,
+      "servingSize": "1 Slice (128g)",
+      "sodium_mg": 670.0,
+      "station": "Hearth",
+      "sugar_g": 4.0,
       "tags": [
-        "Vegan"
+        "Vegetarian"
       ],
       "transFat_g": 0.0
     },
     {
       "allergens": [
-        "Wheat",
-        "Soy"
+        "Eggs",
+        "Milk",
+        "Wheat"
       ],
-      "calories": 220.0,
-      "carbs_g": 28.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 13.0,
+      "calories": 430.0,
+      "carbs_g": 34.0,
+      "cholesterol_mg": 95.0,
+      "fat_g": 18.0,
       "fiber_g": 2.0,
-      "id": "sc-mosher-jordan-lunch-39",
+      "id": "mj-l-2",
       "mealPeriod": "lunch",
-      "name": "Vegan Chocolate Chip Cookie Bar",
+      "name": "Grilled Turkey Burger on Brioche",
+      "protein_g": 32.0,
+      "satFat_g": 5.0,
+      "servingSize": "1 Sandwich (195g)",
+      "sodium_mg": 740.0,
+      "station": "Grille",
+      "sugar_g": 6.0,
+      "tags": [],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 285.0,
+      "carbs_g": 2.0,
+      "cholesterol_mg": 115.0,
+      "fat_g": 15.0,
+      "fiber_g": 0.0,
+      "id": "mj-d-1",
+      "mealPeriod": "dinner",
+      "name": "Lemon Rosemary Roasted Chicken",
+      "protein_g": 35.0,
+      "satFat_g": 4.0,
+      "servingSize": "1 Quarter (155g)",
+      "sodium_mg": 460.0,
+      "station": "Marketplace",
+      "sugar_g": 0.0,
+      "tags": [
+        "Halal",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 55.0,
+      "carbs_g": 7.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 2.5,
+      "fiber_g": 3.0,
+      "id": "mj-d-2",
+      "mealPeriod": "dinner",
+      "name": "Garlic Green Beans",
       "protein_g": 2.0,
-      "satFat_g": 6.0,
-      "servingSize": "Bar (53g)",
-      "sodium_mg": 232.0,
-      "station": "MBakery",
-      "sugar_g": 17.0,
+      "satFat_g": 0.3,
+      "servingSize": "1/2 Cup (85g)",
+      "sodium_mg": 120.0,
+      "station": "Marketplace",
+      "sugar_g": 2.0,
       "tags": [
         "Vegan",
-        "Vegetarian",
-        "Halal",
         "Gluten-Free"
       ],
       "transFat_g": 0.0
     }
   ],
-  "lastUpdated": "2026-12-22T15:36:09Z",
+  "lastUpdated": "2026-12-23T15:33:01Z",
   "project": "SodiumController",
-  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/mosher-jordan/?menuDate=2026-12-22"
+  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/mosher-jordan/?menuDate=2026-12-23"
 }

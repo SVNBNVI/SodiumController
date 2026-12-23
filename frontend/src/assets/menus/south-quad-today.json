@@ -1,118 +1,54 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "hall": "South Quad Dining Hall",
   "hallSlug": "south-quad",
-  "isFallback": false,
-  "itemCount": 31,
+  "isFallback": true,
+  "itemCount": 7,
   "items": [
     {
-      "allergens": [],
-      "calories": 200.0,
-      "carbs_g": 36.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 3.0,
-      "fiber_g": 5.0,
-      "id": "sc-south-quad-breakfast-1",
+      "allergens": [
+        "Eggs",
+        "Milk",
+        "Wheat"
+      ],
+      "calories": 260.0,
+      "carbs_g": 44.0,
+      "cholesterol_mg": 35.0,
+      "fat_g": 6.0,
+      "fiber_g": 1.5,
+      "id": "sq-b-1",
       "mealPeriod": "breakfast",
-      "name": "Oatmeal",
+      "name": "Buttermilk Pancakes",
       "protein_g": 7.0,
-      "satFat_g": 1.0,
-      "servingSize": "Cups (253g)",
-      "sodium_mg": 3.0,
-      "station": "Hot Cereal",
-      "sugar_g": 1.0,
+      "satFat_g": 1.5,
+      "servingSize": "2 Pancakes (116g)",
+      "sodium_mg": 540.0,
+      "station": "24 Carrots",
+      "sugar_g": 9.0,
       "tags": [
-        "Vegan"
+        "Vegetarian"
       ],
       "transFat_g": 0.0
     },
     {
-      "allergens": [],
-      "calories": 23.0,
-      "carbs_g": 1.0,
+      "allergens": [
+        "Eggs"
+      ],
+      "calories": 95.0,
+      "carbs_g": 2.0,
       "cholesterol_mg": 0.0,
       "fat_g": 2.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-breakfast-2",
+      "fiber_g": 0.0,
+      "id": "sq-b-2",
       "mealPeriod": "breakfast",
-      "name": "Spinach Saute",
-      "protein_g": 1.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Serving (43g)",
-      "sodium_mg": 85.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Soy"
-      ],
-      "calories": 134.0,
-      "carbs_g": 7.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 8.0,
-      "fiber_g": 2.0,
-      "id": "sc-south-quad-breakfast-3",
-      "mealPeriod": "breakfast",
-      "name": "Bruschetta Tofu Scramble",
-      "protein_g": 11.0,
-      "satFat_g": 1.0,
-      "servingSize": "1/2 cup (95g)",
-      "sodium_mg": 368.0,
-      "station": "Toast",
-      "sugar_g": 2.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 149.0,
-      "carbs_g": 16.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 9.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-breakfast-4",
-      "mealPeriod": "breakfast",
-      "name": "Potato Tots",
-      "protein_g": 1.0,
-      "satFat_g": 1.0,
-      "servingSize": "1/2 Cup (85g)",
-      "sodium_mg": 382.0,
-      "station": "Toast",
+      "name": "Cage-Free Egg White Omelet",
+      "protein_g": 16.0,
+      "satFat_g": 0.5,
+      "servingSize": "1 Omelet (120g)",
+      "sodium_mg": 190.0,
+      "station": "Grill",
       "sugar_g": 1.0,
       "tags": [
-        "Vegan"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Eggs",
-        "Soy"
-      ],
-      "calories": 163.0,
-      "carbs_g": 0.0,
-      "cholesterol_mg": 336.0,
-      "fat_g": 12.0,
-      "fiber_g": 0.0,
-      "id": "sc-south-quad-breakfast-5",
-      "mealPeriod": "breakfast",
-      "name": "Scrambled Eggs",
-      "protein_g": 11.0,
-      "satFat_g": 4.0,
-      "servingSize": "1/2 cup Serving (84g)",
-      "sodium_mg": 116.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
         "Vegetarian",
         "Gluten-Free"
       ],
@@ -120,623 +56,117 @@
     },
     {
       "allergens": [],
-      "calories": 71.0,
-      "carbs_g": 0.0,
-      "cholesterol_mg": 28.0,
-      "fat_g": 3.0,
-      "fiber_g": 0.0,
-      "id": "sc-south-quad-breakfast-6",
-      "mealPeriod": "breakfast",
-      "name": "Turkey Sausage Links",
-      "protein_g": 6.0,
-      "satFat_g": 1.0,
-      "servingSize": "2 Links (51g)",
-      "sodium_mg": 260.0,
-      "station": "Toast",
-      "sugar_g": 0.0,
-      "tags": [
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 80.0,
-      "carbs_g": 16.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 1.0,
-      "fiber_g": 0.0,
-      "id": "sc-south-quad-breakfast-7",
-      "mealPeriod": "breakfast",
-      "name": "Pancakes",
-      "protein_g": 2.0,
-      "satFat_g": 0.0,
-      "servingSize": "Pancake (45g)",
-      "sodium_mg": 335.0,
-      "station": "Toast",
-      "sugar_g": 3.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 364.0,
-      "carbs_g": 45.0,
-      "cholesterol_mg": 20.0,
-      "fat_g": 20.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-breakfast-8",
-      "mealPeriod": "breakfast",
-      "name": "Vanilla Iced Donuts",
-      "protein_g": 4.0,
-      "satFat_g": 10.0,
-      "servingSize": "Donut (89g)",
-      "sodium_mg": 359.0,
-      "station": "MBakery",
-      "sugar_g": 25.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 314.0,
-      "carbs_g": 40.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 16.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-breakfast-9",
-      "mealPeriod": "breakfast",
-      "name": "Chocolate Glazed Donuts",
-      "protein_g": 4.0,
-      "satFat_g": 8.0,
-      "servingSize": "Donut (82g)",
-      "sodium_mg": 269.0,
-      "station": "MBakery",
-      "sugar_g": 18.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Wheat"
-      ],
-      "calories": 80.0,
-      "carbs_g": 18.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-lunch-10",
-      "mealPeriod": "lunch",
-      "name": "Vegan Tomato Soup",
-      "protein_g": 2.0,
-      "satFat_g": 0.0,
-      "servingSize": "Cups (227g)",
-      "sodium_mg": 429.0,
-      "station": "Soup",
-      "sugar_g": 11.0,
-      "tags": [
-        "Vegan"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 362.0,
-      "carbs_g": 35.0,
-      "cholesterol_mg": 40.0,
-      "fat_g": 18.0,
-      "fiber_g": 2.0,
-      "id": "sc-south-quad-lunch-11",
-      "mealPeriod": "lunch",
-      "name": "Chicken Popper Bowl",
-      "protein_g": 15.0,
-      "satFat_g": 5.0,
-      "servingSize": "Bowl (250g)",
-      "sodium_mg": 877.0,
-      "station": "Signature Maize",
-      "sugar_g": 4.0,
-      "tags": [],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 101.0,
-      "carbs_g": 20.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 1.0,
-      "fiber_g": 3.0,
-      "id": "sc-south-quad-lunch-12",
-      "mealPeriod": "lunch",
-      "name": "Whole Kernel Corn",
-      "protein_g": 3.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 0.0,
-      "station": "Signature Maize",
-      "sugar_g": 8.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk"
-      ],
-      "calories": 56.0,
-      "carbs_g": 1.0,
-      "cholesterol_mg": 15.0,
-      "fat_g": 5.0,
-      "fiber_g": 0.0,
-      "id": "sc-south-quad-lunch-13",
-      "mealPeriod": "lunch",
-      "name": "Shredded Cheddar Cheese",
-      "protein_g": 3.0,
-      "satFat_g": 3.0,
-      "servingSize": "1 Tablespoons (14g)",
-      "sodium_mg": 96.0,
-      "station": "Signature Maize",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegetarian",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 136.0,
-      "carbs_g": 31.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 1.0,
-      "fiber_g": 8.0,
-      "id": "sc-south-quad-lunch-14",
-      "mealPeriod": "lunch",
-      "name": "Lentil Stew",
-      "protein_g": 8.0,
-      "satFat_g": 0.0,
-      "servingSize": "8 oz Cup (227g)",
-      "sodium_mg": 475.0,
-      "station": "24 Carrots",
-      "sugar_g": 5.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 167.0,
-      "carbs_g": 39.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-lunch-15",
-      "mealPeriod": "lunch",
-      "name": "Medium Grain Rice",
-      "protein_g": 3.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 379.0,
-      "station": "24 Carrots",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 108.0,
-      "carbs_g": 9.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 7.0,
-      "fiber_g": 3.0,
-      "id": "sc-south-quad-lunch-16",
-      "mealPeriod": "lunch",
-      "name": "Sauteed Sugar Snap Peas",
-      "protein_g": 3.0,
-      "satFat_g": 1.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 5.0,
-      "station": "24 Carrots",
-      "sugar_g": 5.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Wheat",
-        "Soy",
-        "Sesame"
-      ],
-      "calories": 224.0,
-      "carbs_g": 41.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 4.0,
-      "fiber_g": 6.0,
-      "id": "sc-south-quad-lunch-17",
-      "mealPeriod": "lunch",
-      "name": "Sweet Potato Quinoa Burger on White Bun",
-      "protein_g": 7.0,
-      "satFat_g": 0.0,
-      "servingSize": "Burger (148g)",
-      "sodium_mg": 506.0,
-      "station": "24 Carrots",
-      "sugar_g": 5.0,
-      "tags": [
-        "Vegan"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 78.0,
-      "carbs_g": 4.0,
-      "cholesterol_mg": 27.0,
-      "fat_g": 3.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-lunch-18",
-      "mealPeriod": "lunch",
-      "name": "Beef and Three Mushroom Goulash",
-      "protein_g": 10.0,
-      "satFat_g": 1.0,
-      "servingSize": "4 oz Serving (113g)",
-      "sodium_mg": 212.0,
-      "station": "Halal",
-      "sugar_g": 2.0,
-      "tags": [
-        "Halal",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 111.0,
+      "calories": 165.0,
       "carbs_g": 24.0,
       "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 0.0,
-      "id": "sc-south-quad-lunch-19",
-      "mealPeriod": "lunch",
-      "name": "Long Grain Rice",
+      "fat_g": 6.0,
+      "fiber_g": 2.5,
+      "id": "sq-b-3",
+      "mealPeriod": "breakfast",
+      "name": "Seasoned Breakfast Potatoes",
       "protein_g": 3.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (74g)",
-      "sodium_mg": 333.0,
-      "station": "Halal",
-      "sugar_g": 0.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 37.0,
-      "carbs_g": 7.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 3.0,
-      "id": "sc-south-quad-lunch-20",
-      "mealPeriod": "lunch",
-      "name": "Steamed Broccoli",
-      "protein_g": 3.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 36.0,
-      "station": "Halal",
-      "sugar_g": 2.0,
-      "tags": [
-        "Vegan",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Wheat"
-      ],
-      "calories": 92.0,
-      "carbs_g": 19.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 0.0,
-      "fiber_g": 2.0,
-      "id": "sc-south-quad-lunch-21",
-      "mealPeriod": "lunch",
-      "name": "Gemelli Pasta",
-      "protein_g": 3.0,
-      "satFat_g": 0.0,
-      "servingSize": "3 oz Serving (59g)",
-      "sodium_mg": 0.0,
-      "station": "Vita",
+      "satFat_g": 0.8,
+      "servingSize": "1/2 Cup (105g)",
+      "sodium_mg": 390.0,
+      "station": "Grill",
       "sugar_g": 1.0,
       "tags": [
-        "Vegan"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk"
-      ],
-      "calories": 165.0,
-      "carbs_g": 6.0,
-      "cholesterol_mg": 41.0,
-      "fat_g": 14.0,
-      "fiber_g": 0.0,
-      "id": "sc-south-quad-lunch-22",
-      "mealPeriod": "lunch",
-      "name": "Alfredo Sauce",
-      "protein_g": 6.0,
-      "satFat_g": 8.0,
-      "servingSize": "1/4 Cup (85g)",
-      "sodium_mg": 576.0,
-      "station": "Vita",
-      "sugar_g": 3.0,
-      "tags": [
-        "Vegetarian",
-        "Gluten-Free"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [],
-      "calories": 64.0,
-      "carbs_g": 10.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 3.0,
-      "fiber_g": 2.0,
-      "id": "sc-south-quad-lunch-23",
-      "mealPeriod": "lunch",
-      "name": "Marinara Sauce",
-      "protein_g": 2.0,
-      "satFat_g": 0.0,
-      "servingSize": "1/2 Cup (113g)",
-      "sodium_mg": 345.0,
-      "station": "Vita",
-      "sugar_g": 5.0,
-      "tags": [
         "Vegan",
         "Gluten-Free"
       ],
       "transFat_g": 0.0
     },
     {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 311.0,
-      "carbs_g": 33.0,
-      "cholesterol_mg": 28.0,
-      "fat_g": 11.0,
-      "fiber_g": 2.0,
-      "id": "sc-south-quad-lunch-24",
-      "mealPeriod": "lunch",
-      "name": "Pepperoni Pizza",
-      "protein_g": 13.0,
-      "satFat_g": 4.0,
-      "servingSize": "Slice (113g)",
-      "sodium_mg": 647.0,
-      "station": "Pizziti",
-      "sugar_g": 2.0,
-      "tags": [
-        "Halal"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 283.0,
-      "carbs_g": 33.0,
-      "cholesterol_mg": 21.0,
-      "fat_g": 8.0,
-      "fiber_g": 2.0,
-      "id": "sc-south-quad-lunch-25",
-      "mealPeriod": "lunch",
-      "name": "Cheese Pizza",
-      "protein_g": 12.0,
-      "satFat_g": 3.0,
-      "servingSize": "Slice (105g)",
-      "sodium_mg": 540.0,
-      "station": "Pizziti",
-      "sugar_g": 2.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Wheat",
-        "Soy",
-        "Sesame"
-      ],
-      "calories": 281.0,
-      "carbs_g": 17.0,
-      "cholesterol_mg": 73.0,
-      "fat_g": 14.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-lunch-26",
-      "mealPeriod": "lunch",
-      "name": "Beef and Mushroom Blended Burger",
-      "protein_g": 21.0,
-      "satFat_g": 5.0,
-      "servingSize": "Hamburger (120g)",
-      "sodium_mg": 242.0,
-      "station": "Wild Fire Maize",
-      "sugar_g": 2.0,
-      "tags": [
-        "Halal"
-      ],
-      "transFat_g": 1.0
-    },
-    {
-      "allergens": [
-        "Wheat",
-        "Soy",
-        "Sesame"
-      ],
-      "calories": 453.0,
-      "carbs_g": 34.0,
-      "cholesterol_mg": 51.0,
-      "fat_g": 26.0,
-      "fiber_g": 2.0,
-      "id": "sc-south-quad-lunch-27",
-      "mealPeriod": "lunch",
-      "name": "Chicken Patty w/ White Bun",
-      "protein_g": 21.0,
-      "satFat_g": 4.0,
-      "servingSize": "Sandwich (168g)",
-      "sodium_mg": 884.0,
-      "station": "Wild Fire Maize",
-      "sugar_g": 3.0,
-      "tags": [],
-      "transFat_g": 0.0
-    },
-    {
       "allergens": [],
-      "calories": 170.0,
-      "carbs_g": 15.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 12.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-lunch-28",
+      "calories": 460.0,
+      "carbs_g": 48.0,
+      "cholesterol_mg": 85.0,
+      "fat_g": 13.0,
+      "fiber_g": 7.0,
+      "id": "sq-l-1",
       "mealPeriod": "lunch",
-      "name": "Seasoned Fries",
-      "protein_g": 2.0,
-      "satFat_g": 1.0,
-      "servingSize": "1/2 Cup (77g)",
-      "sodium_mg": 147.0,
-      "station": "Wild Fire Maize",
-      "sugar_g": 0.0,
+      "name": "Chipotle Chicken Burrito Bowl",
+      "protein_g": 36.0,
+      "satFat_g": 3.5,
+      "servingSize": "1 Bowl (280g)",
+      "sodium_mg": 890.0,
+      "station": "Latin",
+      "sugar_g": 3.0,
       "tags": [
-        "Vegan"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 296.0,
-      "carbs_g": 33.0,
-      "cholesterol_mg": 79.0,
-      "fat_g": 18.0,
-      "fiber_g": 0.0,
-      "id": "sc-south-quad-lunch-29",
-      "mealPeriod": "lunch",
-      "name": "Mango Cheesecake",
-      "protein_g": 4.0,
-      "satFat_g": 11.0,
-      "servingSize": "Piece (88g)",
-      "sodium_mg": 155.0,
-      "station": "MBakery",
-      "sugar_g": 28.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Milk",
-        "Eggs",
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 291.0,
-      "carbs_g": 30.0,
-      "cholesterol_mg": 97.0,
-      "fat_g": 18.0,
-      "fiber_g": 1.0,
-      "id": "sc-south-quad-lunch-30",
-      "mealPeriod": "lunch",
-      "name": "Espresso Brownie",
-      "protein_g": 6.0,
-      "satFat_g": 11.0,
-      "servingSize": "Pieces (89g)",
-      "sodium_mg": 209.0,
-      "station": "MBakery",
-      "sugar_g": 24.0,
-      "tags": [
-        "Vegetarian"
-      ],
-      "transFat_g": 0.0
-    },
-    {
-      "allergens": [
-        "Wheat",
-        "Soy"
-      ],
-      "calories": 276.0,
-      "carbs_g": 45.0,
-      "cholesterol_mg": 0.0,
-      "fat_g": 10.0,
-      "fiber_g": 2.0,
-      "id": "sc-south-quad-lunch-31",
-      "mealPeriod": "lunch",
-      "name": "Triple Berry Crisp",
-      "protein_g": 2.0,
-      "satFat_g": 5.0,
-      "servingSize": "Serving (130g)",
-      "sodium_mg": 241.0,
-      "station": "MBakery",
-      "sugar_g": 26.0,
-      "tags": [
-        "Vegan",
-        "Vegetarian",
         "Halal",
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [
+        "Milk",
+        "Wheat"
+      ],
+      "calories": 410.0,
+      "carbs_g": 46.0,
+      "cholesterol_mg": 35.0,
+      "fat_g": 18.0,
+      "fiber_g": 6.0,
+      "id": "sq-l-2",
+      "mealPeriod": "lunch",
+      "name": "Black Bean & Roasted Corn Quesadilla",
+      "protein_g": 17.0,
+      "satFat_g": 8.0,
+      "servingSize": "1 Quesadilla (175g)",
+      "sodium_mg": 760.0,
+      "station": "Latin",
+      "sugar_g": 3.0,
+      "tags": [
+        "Vegetarian"
+      ],
+      "transFat_g": 0.0
+    },
+    {
+      "allergens": [],
+      "calories": 340.0,
+      "carbs_g": 4.0,
+      "cholesterol_mg": 95.0,
+      "fat_g": 23.0,
+      "fiber_g": 0.0,
+      "id": "sq-d-1",
+      "mealPeriod": "dinner",
+      "name": "Smoked Beef Brisket",
+      "protein_g": 29.0,
+      "satFat_g": 9.0,
+      "servingSize": "4 oz (113g)",
+      "sodium_mg": 720.0,
+      "station": "Smoke & Spice",
+      "sugar_g": 3.0,
+      "tags": [
+        "Gluten-Free"
+      ],
+      "transFat_g": 0.5
+    },
+    {
+      "allergens": [],
+      "calories": 130.0,
+      "carbs_g": 25.0,
+      "cholesterol_mg": 0.0,
+      "fat_g": 2.5,
+      "fiber_g": 4.0,
+      "id": "sq-d-2",
+      "mealPeriod": "dinner",
+      "name": "Roasted Sweet Potato Wedges",
+      "protein_g": 2.0,
+      "satFat_g": 0.4,
+      "servingSize": "1/2 Cup (110g)",
+      "sodium_mg": 95.0,
+      "station": "Kosher",
+      "sugar_g": 6.0,
+      "tags": [
+        "Vegan",
         "Gluten-Free"
       ],
       "transFat_g": 0.0
     }
   ],
-  "lastUpdated": "2026-12-22T15:36:05Z",
+  "lastUpdated": "2026-12-23T15:33:01Z",
   "project": "SodiumController",
-  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-22"
+  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-23"
 }

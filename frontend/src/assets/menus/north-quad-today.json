@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "hall": "North Quad Dining Hall",
   "hallSlug": "north-quad",
   "isFallback": true,
@@ -146,7 +146,7 @@
       "transFat_g": 0.0
     }
   ],
-  "lastUpdated": "2026-12-22T15:36:11Z",
+  "lastUpdated": "2026-12-23T15:33:01Z",
   "project": "SodiumController",
-  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/north-quad/?menuDate=2026-12-22"
+  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/north-quad/?menuDate=2026-12-23"
 }
