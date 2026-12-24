@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23",
+  "date": "2026-12-24",
   "hall": "Mosher-Jordan Dining Hall",
   "hallSlug": "mosher-jordan",
   "isFallback": true,
@@ -144,7 +144,7 @@
       "transFat_g": 0.0
     }
   ],
-  "lastUpdated": "2026-12-23T15:33:01Z",
+  "lastUpdated": "2026-12-24T15:27:35Z",
   "project": "SodiumController",
-  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/mosher-jordan/?menuDate=2026-12-23"
+  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/mosher-jordan/?menuDate=2026-12-24"
 }
