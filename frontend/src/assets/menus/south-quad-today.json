@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28",
+  "date": "2026-12-29",
   "hall": "South Quad Dining Hall",
   "hallSlug": "south-quad",
   "isFallback": true,
@@ -166,7 +166,7 @@
       "transFat_g": 0.0
     }
   ],
-  "lastUpdated": "2026-12-28T18:38:48Z",
+  "lastUpdated": "2026-12-29T16:15:34Z",
   "project": "SodiumController",
-  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-28"
+  "sourceUrl": "https://dining.umich.edu/menus-locations/dining-halls/south-quad/?menuDate=2026-12-29"
 }
